@@ -1,0 +1,368 @@
+[
+ {
+  "date": "2026-12-07",
+  "slug": "chatgpt-business-profiles",
+  "pillar": "AI Brief",
+  "accent": "ice",
+  "theme": "dark",
+  "topic": "OpenAI Businesses in ChatGPT / Business Hub (beta, 10 Nov 2026): claim profile, insights; test AI answers; consistent info",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "ChatGPT now lets you **claim your business**.",
+    "sub": "What OpenAI launched on 10 November, and what an aircon business should do about it this week."
+   },
+   {
+    "type": "point",
+    "kicker": "10 Nov 2026 · OpenAI",
+    "title": "What launched",
+    "body": "Businesses in ChatGPT, in beta. Eligible businesses can claim a profile at **chatgpt.com/business-hub**, verify it, and keep their details current."
+   },
+   {
+    "type": "point",
+    "title": "What you get to see",
+    "body": "Aggregated counts of how often ChatGPT mentions you and sends clicks to your website, plus the topics of conversations where your site gets cited. Numbers only show once there's enough activity."
+   },
+   {
+    "type": "stat",
+    "big": "45%",
+    "title": "of consumers now use AI tools to find local businesses. A year earlier it was 6%.",
+    "source": "BrightLocal Local Consumer Review Survey 2026 (US, 1,002 adults)"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Test it before you claim it",
+    "body": "Ask ChatGPT and Google's Ask Maps: ‘Who's a good aircon installer near [your suburb]?’ Write down who gets named and what's said about you."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Claim it, then fix the inputs",
+    "body": "Same business name, hours, service areas and services on your website, Google Business Profile and directories. AI answers get pieced together from all of them."
+   },
+   {
+    "type": "close",
+    "title": "Claiming won't buy you a recommendation. It does show you the conversation.",
+    "body": "OpenAI doesn't say a claimed profile ranks better. Save this for when you're at a desk."
+   }
+  ],
+  "linkedin": "On 10 November, OpenAI opened Businesses in ChatGPT in beta. Eligible businesses can now claim a profile through Business Hub (chatgpt.com/business-hub), verify ownership and keep their details current, a bit like a Google Business Profile.\n\nIt matters for aircon businesses because homeowners have started asking AI who to call. BrightLocal's 2026 survey found 45% of consumers used an AI tool to find a local business, up from 6% the year before. That's US data, but the products are already here: ChatGPT added location sharing for \"near me\" answers in March, and Google rolled out Gemini-powered Ask Maps in Australia in August.\n\nThe useful part of claiming is the insights. OpenAI says you'll see aggregated counts of how often ChatGPT mentions you and sends clicks to your website, plus the topics of conversations where your site gets cited. It's the first real window into that channel.\n\nThree things worth doing this week:\n1. Ask ChatGPT and Ask Maps who's a good aircon installer in your suburb. Note who gets named and what's said about you.\n2. Claim your profile if you're eligible.\n3. Make your name, hours, service areas and services match across your website, Google Business Profile and directories, because AI answers get pieced together from all of them.\n\nOne honest caveat: OpenAI doesn't claim that a claimed profile gets recommended more. Treat it as a way to see the conversation and keep your details accurate.\n\nSources: OpenAI, Introducing Businesses in ChatGPT (10 Nov 2026); BrightLocal, Local Consumer Review Survey 2026; Google Australia, Ask Maps (Aug 2026).",
+  "facebook": "Heads up for aircon business owners: since 10 November you can claim your business inside ChatGPT. It's in beta at chatgpt.com/business-hub. Once you're verified you can update your details and see how often ChatGPT mentions you and sends people to your website.\n\nBefore you claim it, try this. Ask ChatGPT \"who's a good aircon installer near [your suburb]?\" and see who it names. Swipe for what to do next.",
+  "instagram": "ChatGPT now lets you claim your business.\n\nOpenAI opened Businesses in ChatGPT in beta on 10 Nov. Eligible businesses can claim a profile, keep their details current, and see how often ChatGPT mentions them and sends clicks to their site. With 45% of consumers now using AI to find local businesses (BrightLocal 2026), it's worth 15 minutes this week.\n\nSwipe for the two-step check, and save it for when you're at a desk.\n\n#airconditioning #hvacbusiness #chatgpt #aitools #localseo #tradiesofaustralia",
+  "sources": [
+   "https://openai.com/index/introducing-businesses-chatgpt/",
+   "https://www.brightlocal.com/learn/local-consumer-review-survey/",
+   "https://blog.google/intl/en-au/products/explore-get-answers/ask-maps-australia/",
+   "https://ppc.land/chatgpt-quietly-rolled-out-location-sharing-and-local-search-may-never-be-the-same/"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "heatwave-mode-automation",
+  "pillar": "Automation Teardown",
+  "accent": "heat",
+  "theme": "dark",
+  "topic": "Heatwave mode: forecast-triggered workflow (team alert, opted-in customer texts, voicemail/banner, ad budget) with Spam Act guardrails",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Let the forecast switch your business into **heatwave mode**.",
+    "sub": "An automation any aircon business can run. Swipe for the build."
+   },
+   {
+    "type": "point",
+    "title": "The problem",
+    "body": "Every heatwave brings the same scramble. Phones run hot, vans run short on stock, and after-hours rules get made up on the spot. The forecast usually saw it coming three days earlier."
+   },
+   {
+    "type": "flow",
+    "title": "The trigger",
+    "steps": [
+     {
+      "label": "5am daily",
+      "text": "Pull the 3-day forecast for your service area from a weather API"
+     },
+     {
+      "label": "Check",
+      "text": "Any day at **35° or hotter**? Set the number that suits your area"
+     },
+     {
+      "label": "If yes",
+      "text": "Run the heatwave playbook, once per hot spell"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "The heatwave playbook",
+    "steps": [
+     {
+      "label": "Team",
+      "text": "Message the crew chat: peak roster on, check van stock"
+     },
+     {
+      "label": "Customers",
+      "text": "Text opted-in customers who are due for a service, with this week's open slots"
+     },
+     {
+      "label": "Phones",
+      "text": "Switch voicemail and website banner to heatwave wording"
+     },
+     {
+      "label": "Ads",
+      "text": "Lift the daily budget on repair searches"
+     }
+    ]
+   },
+   {
+    "type": "point",
+    "title": "The tools",
+    "body": "n8n, Make or Zapier for the logic. A weather API for the forecast. Your job management software's API for the due-for-service list. Your SMS provider for the texts. A few hours of setup, then it runs every morning."
+   },
+   {
+    "type": "point",
+    "title": "The guardrails",
+    "body": "Start with the team alert only. Text only customers who've agreed to marketing, with a working opt-out, as the Spam Act requires. Approve the first few runs by hand.",
+    "source": "ACMA, Spam Act rules for SMS"
+   },
+   {
+    "type": "close",
+    "title": "The forecast gives you three days' notice. Use them.",
+    "body": "Save this for a quiet afternoon."
+   }
+  ],
+  "linkedin": "Every heatwave, aircon businesses get the same three days of chaos: phones ringing out, vans short on stock, after-hours rules invented at 9pm. The annoying part is that the forecast saw it coming.\n\nSo here's an automation we'd build for any aircon business before January. We call it heatwave mode.\n\nThe trigger: every morning at 5am, pull the 3-day forecast for your service area from a weather API. If any day is forecast at 35 degrees or hotter (set the threshold that suits your area), run the playbook once for that hot spell.\n\nThe playbook:\n- Message the crew chat to switch on the peak roster and check van stock.\n- Text customers who've opted in to marketing and are due for a service, with this week's open slots.\n- Switch your voicemail and website banner to heatwave wording, so callers know what to expect.\n- Lift the daily budget on repair searches in Google Ads.\n\nThe stack is ordinary: n8n, Make or Zapier for the logic, a weather API, your job management software's API for the customer list, and your SMS provider. Most of it is a few hours of setup.\n\nTwo guardrails. Start with the team alert only and add customer texts once you trust it. And only text people who've agreed to marketing, with a working opt-out, because the Spam Act covers SMS as much as email.\n\nThe forecast hands you three days' notice. This just makes sure you use them.\n\nSource: ACMA, Spam Act rules for email and SMS marketing.",
+  "facebook": "An automation idea for aircon businesses before summer really kicks in: heatwave mode.\n\nEvery morning a simple workflow checks the 3-day forecast. If it's going to hit 35 or more, it messages your crew to switch on the peak roster and check van stock, texts opted-in customers who are due for a service, and switches your voicemail to heatwave wording. Swipe for the full build and the guardrails.",
+  "instagram": "Let the forecast switch your business into heatwave mode.\n\nEvery morning, an automation checks the 3-day forecast. Hit 35° or more and it alerts your crew, texts opted-in customers who are due for a service, updates your voicemail and lifts your repair ad budget. Built with n8n, Make or Zapier, a weather API and your job software.\n\nSwipe for the full workflow and the guardrails.\n\n#airconditioning #hvacbusiness #automation #businessautomation #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://acma.gov.au/sites/default/files/2024-05/Fact%20sheet%20-%20email%20and%20SMS%20unsubscribe%20rules.pdf",
+   "https://business.gov.au/marketing-and-advertising/promoting-your-business-by-email-or-text-messages"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "ask-maps-reviews",
+  "pillar": "Getting Found",
+  "accent": "psych",
+  "theme": "dark",
+  "topic": "Google Ask Maps (AU, Aug 2026) summarises review content; shape reviews: specifics, detailed replies, recency, GBP fields",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Your reviews are now what **AI says about you**.",
+    "sub": "How Google's Ask Maps reads your reviews, and how to shape what it finds."
+   },
+   {
+    "type": "point",
+    "kicker": "Aug 2026 · Google",
+    "title": "Ask Maps is live in Australia",
+    "body": "Gemini inside Google Maps. Ask it a question and it answers from review content, summarising what people say about each business."
+   },
+   {
+    "type": "stat",
+    "big": "74%",
+    "title": "of consumers only pay attention to reviews from the **last 3 months**.",
+    "source": "BrightLocal Local Consumer Review Survey 2026 (US)"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Ask for specifics",
+    "body": "‘Would you mind mentioning the job and your suburb?’ A review that says ‘ducted service in Carindale, sorted the zoning’ gives AI something concrete to repeat."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Reply with details",
+    "body": "89% of people expect owners to respond. Name the system, the fault and the fix, so your reply adds information instead of a plain ‘thanks!’",
+    "source": "BrightLocal Local Consumer Review Survey 2026"
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Fill in the boring fields",
+    "body": "Services, service areas, hours and photos on your Google Business Profile. AI summaries draw on that profile data too."
+   },
+   {
+    "type": "close",
+    "title": "You can't edit the AI's answer. You can shape what it reads.",
+    "body": "Save this for your next team meeting."
+   }
+  ],
+  "linkedin": "Google rolled out Ask Maps in Australia in August. It's Gemini built into Google Maps. A homeowner can type \"who's good for a ducted aircon service near Carindale and actually turns up on time?\" and get a conversational answer built from review content, with a summary of what people say about each business.\n\nThat changes what a review is for. It used to be a star rating someone skimmed. Now it's raw material for the answer an AI gives about you.\n\nThree habits that shape what the AI finds:\n\nAsk for specifics. \"Would you mind mentioning the job and your suburb?\" A review that says \"ducted service in Carindale, sorted the zoning, explained everything\" gives the AI something concrete to repeat. \"Great service\" gives it very little.\n\nReply with details. BrightLocal's 2026 survey found 89% of consumers expect owners to respond to reviews. Name the system, the fault and the fix, so your reply adds information.\n\nKeep them fresh. The same survey found 74% of consumers only pay attention to reviews from the last three months. A steady few each week keeps the summary current.\n\nThen fill in the boring fields on your Google Business Profile: services, service areas, hours and photos. AI summaries draw on that data too.\n\nYou can't edit the AI's answer. You can shape what it reads.\n\nSources: Google Australia, Ask Maps rollout (Aug 2026); BrightLocal, Local Consumer Review Survey 2026 (US).",
+  "facebook": "Google's Ask Maps is now live in Australia. People can ask Google Maps things like \"who's a reliable aircon installer near me?\" and get an answer built from what your reviews say.\n\nSo the words in your reviews now matter as much as the stars. Ask happy customers to mention the job and their suburb, reply to every review with details, and keep new ones coming each week. Swipe for the full rundown.",
+  "instagram": "Your reviews are now what AI says about you.\n\nGoogle's Ask Maps (live in Australia since August) answers questions like \"who's a reliable aircon installer near me?\" by summarising what reviews say about each business. And 74% of consumers only pay attention to reviews from the last 3 months (BrightLocal 2026).\n\nSwipe for three habits that shape what the AI finds.\n\n#airconditioning #hvacbusiness #localseo #googlereviews #aitools #tradiesofaustralia",
+  "sources": [
+   "https://blog.google/intl/en-au/products/explore-get-answers/ask-maps-australia/",
+   "https://tech.yahoo.com/general/articles/google-maps-picks-gemini-integration-140022479.html",
+   "https://www.brightlocal.com/learn/local-consumer-review-survey/"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "voice-note-to-quote-prompt",
+  "pillar": "Prompt Lab",
+  "accent": "systems",
+  "theme": "dark",
+  "topic": "ChatGPT prompt: site voice note to homeowner quote summary, with never-invent guardrail; privacy note; ServiceTitan 63%/38% AI gap",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Voice note in the ute. **Quote in their inbox** before the next job.",
+    "sub": "A copy-paste ChatGPT prompt for aircon quotes, with the line that stops it making things up."
+   },
+   {
+    "type": "stat",
+    "big": "38%",
+    "title": "of Australian trade businesses have adopted AI, while **63%** say it's relevant to them.",
+    "body": "The gap is usually one practical first use. This is a good one.",
+    "source": "ServiceTitan, 2026 Australian State of the Trades report"
+   },
+   {
+    "type": "prompt",
+    "title": "The prompt",
+    "prompt": "You're the office manager at [business], an aircon company in [city]. Turn my site notes into a quote summary for the homeowner.\n\nPlain Australian English. No jargon.\nSections: What we found / What we recommend / Options / Next steps.\n\nNever invent prices, model numbers or measurements. List anything missing under 'To confirm'.\n\nSite notes: [paste transcript]"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "How to use it",
+    "body": "Record a voice note before you leave site and let your phone transcribe it. Paste it in, add prices from your price book, check the ‘To confirm’ list, send."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "The line that matters",
+    "body": "‘Never invent prices, model numbers or measurements.’ AI fills gaps with confident guesses. This line makes it flag them instead."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Keep customer details out",
+    "body": "On a free AI account, strip names, addresses and phone numbers from the notes. Add them back in your job software."
+   },
+   {
+    "type": "close",
+    "title": "AI writes the draft. You own the price.",
+    "body": "Save this prompt for your next quote."
+   }
+  ],
+  "linkedin": "ServiceTitan's 2026 Australian State of the Trades report found 63% of trade businesses see AI as relevant to them, but only 38% have adopted it. In our experience, what's usually missing is one concrete job for AI to do on a Monday morning.\n\nQuotes are a good first job. Most aircon quotes start as notes scribbled in the ute or a voice memo, then get written up at night. This prompt turns those notes into something a homeowner can read:\n\n\"You're the office manager at [business], an aircon company in [city]. Turn my site notes into a quote summary for the homeowner. Plain Australian English, no jargon. Sections: What we found / What we recommend / Options / Next steps. Never invent prices, model numbers or measurements. List anything missing under 'To confirm'. Site notes: [paste transcript]\"\n\nHow to use it: record a voice note before you leave site, let your phone transcribe it, paste it in, add prices from your price book, check the \"To confirm\" list, and send.\n\nThe most important line is the one about not inventing anything. AI fills gaps with confident guesses, and a made-up model number on a quote is worse than a blank. That line makes it flag the gaps instead.\n\nTwo practical notes. If you're on a free AI account, strip customer names, addresses and phone numbers out of the notes first. And check what your job management software already includes, because several now have AI quoting built in.\n\nSource: ServiceTitan, 2026 Australian State of the Trades report.",
+  "facebook": "A ChatGPT prompt worth saving if you write aircon quotes at night. Record a voice note on site, transcribe it, and paste it into this:\n\n\"You're the office manager at [business], an aircon company in [city]. Turn my site notes into a quote summary for the homeowner. Plain Australian English. Sections: What we found / What we recommend / Options / Next steps. Never invent prices, model numbers or measurements. List anything missing under 'To confirm'. Site notes: [paste]\"\n\nAdd your prices, check the list, send.",
+  "instagram": "Voice note in the ute. Quote in their inbox before the next job.\n\nThe prompt is on slide 3. Record a voice note on site, transcribe it, paste it in, add your prices and send. The key line is \"never invent prices, model numbers or measurements\", which makes the AI flag gaps instead of guessing.\n\nSave this for your next quote.\n\n#airconditioning #hvacbusiness #chatgpt #aitools #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.servicetitan.com/podcasts/australian-state-of-the-trades-report-interview"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "ai-training-gap",
+  "pillar": "The Numbers",
+  "accent": "numbers",
+  "theme": "paper",
+  "topic": "OpenAI-commissioned AU SME survey: 7 in 10 no AI training; 74% of users save 1hr+/week; barriers privacy 39%, quality 35%, tools 30%; CommBank masterclass",
+  "slides": [
+   {
+    "type": "stat",
+    "big": "7 in 10",
+    "title": "Australian small business owners have had **no formal training** in AI.",
+    "body": "Of those already using it, 74% save at least an hour a week. 26% save seven hours or more.",
+    "source": "OpenAI-commissioned survey of 1,000+ Australian SMEs, reported Sept 2026"
+   }
+  ],
+  "linkedin": "Research OpenAI commissioned this year surveyed more than 1,000 Australian small business owners. Seven in ten had never had any formal instruction in using AI. Among the ones already using it, 74% said it saves them at least an hour a week, and 26% said seven hours or more.\n\nThe reasons non-users gave are worth taking seriously, because they're the right concerns for an aircon business too:\n- Data privacy (39%). Fair. Keep customer names, addresses and phone numbers out of free accounts. Paid business plans don't train on your data by default, and free accounts have a setting to opt out.\n- Output quality (35%). Also fair. Give AI jobs where mistakes are easy to spot, like a quote summary or follow-up email you'll read before sending, and tell it never to invent prices or model numbers.\n- Not knowing which tools to use (30%). Start with what you already pay for. Plenty of job management software now has AI writing or quoting built in, and one general assistant covers most of the rest.\n\nIf you bank with CommBank, it's running a free AI masterclass series aimed at tradies, and eligible sole traders and single-director businesses can get two ChatGPT business seats free for 60 days.\n\nAn hour a week is about 50 hours a year. That's a decent return on one afternoon of learning.\n\nSource: Dynamic Business (6 Sept 2026), reporting OpenAI-commissioned research and the CommBank AI program.",
+  "facebook": "Seven in ten Australian small business owners have never had any training in AI, according to research OpenAI commissioned this year. Among those already using it, 74% save at least an hour a week.\n\nThe usual worries are fair ones: privacy, whether the output's any good, and which tool to even use. Easiest start for an aircon business is the AI already inside your job management software, used for drafts you check before they go out.",
+  "instagram": "7 in 10 Australian small business owners have had no formal training in AI. Of those already using it, 74% save at least an hour a week (OpenAI-commissioned survey, Sept 2026).\n\nEasiest start for an aircon business: use the AI already built into your job software for drafts you check before sending, and keep customer details out of free AI accounts.\n\n#airconditioning #hvacbusiness #aitools #smallbusinessaustralia #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://dynamicbusiness.com/article/commbank-and-openai-are-betting-ai-can-fix-the-tradie-admin-problem"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "fake-invoice-scams",
+  "pillar": "Tech Risk",
+  "accent": "risk",
+  "theme": "dark",
+  "topic": "Payment redirection scams ($166.8M AU losses 2025, +9.3%); five fixes: MFA, payment links, invoice line, call-back, SPF/DKIM/DMARC",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Australians lost **$166.8M** to fake invoice scams in 2025.",
+    "sub": "Aircon businesses send and receive invoices all day. Five fixes, most of them free."
+   },
+   {
+    "type": "point",
+    "title": "How it works",
+    "body": "A scammer gets into an email account or registers a lookalike address, then sends a real-looking invoice with new bank details. The money disappears and the real invoice is still unpaid.",
+    "source": "CommBank, Oct 2026; ACCC Scamwatch"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Lock every inbox",
+    "body": "Turn on multi-factor authentication for every email account in the business, including the tech who ‘only uses it for job sheets’."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Send payment links",
+    "body": "Let customers pay by card link from your job software, so nobody is keying bank details from an email."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Say it on every invoice",
+    "body": "‘We will never change our bank details by email. Call us on our usual number to check.’"
+   },
+   {
+    "type": "point",
+    "num": "04",
+    "title": "Call before you pay a supplier",
+    "body": "Wholesaler says their bank account changed? Ring the number you already have, never the one in the email.",
+    "source": "ACCC advice"
+   },
+   {
+    "type": "point",
+    "num": "05",
+    "title": "Protect your domain",
+    "body": "Ask whoever runs your website to set up SPF, DKIM and DMARC. They make it much harder for someone to send email pretending to be you."
+   },
+   {
+    "type": "close",
+    "title": "Scammers automate too. Put a phone call in their way.",
+    "body": "Save this and send it to whoever does your accounts."
+   }
+  ],
+  "linkedin": "Payment redirection scams cost Australians $166.8 million in 2025, up 9.3% on the year before, according to the National Anti-Scam Centre. Among small businesses, false billing was the most commonly reported scam type.\n\nAircon businesses are exposed on both sides. You email invoices to homeowners, and you pay wholesalers and suppliers by bank transfer. The scam works the same way in both directions: someone gets into an email account or registers a lookalike address, then sends a convincing invoice with new bank details. CommBank warned in October that the obvious warning signs often aren't there any more.\n\nFive fixes, most of them free:\n1. Multi-factor authentication on every inbox in the business, including the tech who only uses email for job sheets.\n2. Card payment links from your job software, so customers aren't typing bank details out of an email.\n3. A line on every invoice saying you will never change bank details by email, and to call your usual number to check.\n4. Before paying a supplier whose details have \"changed\", ring the number you already have, never the one in the email.\n5. SPF, DKIM and DMARC on your domain. Ask whoever runs your website. They make it much harder for someone to send email as you.\n\nScammers use automation too. A 30-second phone call is still the best filter.\n\nSources: National Anti-Scam Centre, Targeting Scams Report 2025; CommBank Newsroom (19 Oct 2026); ACCC Scamwatch.",
+  "facebook": "Australians lost $166.8 million to fake invoice scams in 2025. Aircon businesses get hit both ways: customers paying you, and you paying suppliers.\n\nQuick fixes: turn on two-step login for every email account, send customers card payment links instead of bank details, and if a supplier says their bank details have changed, call the number you already have before paying. Swipe for all five.",
+  "instagram": "Australians lost $166.8M to fake invoice scams in 2025 (National Anti-Scam Centre).\n\nAircon businesses send and receive invoices all day, which makes you a target in both directions, and false billing is the most reported scam type among small businesses. Swipe for five fixes, most of them free, and send this to whoever does your accounts.\n\n#airconditioning #hvacbusiness #cybersecurity #smallbusinessaustralia #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://itwire.com/business-it-news/security/scams-awareness-week-what-australians-need-to-know-in-2026",
+   "https://www.commbank.com.au/articles/newsroom/2026/10/payment-redirection-scams-how-they-work.html",
+   "https://www.accc.gov.au/media-release/beware-of-fake-invoices-from-scammers-impersonating-businesses"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "ai-you-already-pay-for",
+  "pillar": "Hot Take",
+  "accent": "team",
+  "theme": "paper",
+  "topic": "Hot take: most underused AI tool is in the job management software you already pay for (ServiceM8 writing helper, AI quoting, Auto-Invoice 30% as-is)",
+  "slides": [
+   {
+    "type": "statement",
+    "title": "The most underused AI tool in your business is probably **one you already pay for**.",
+    "body": "Before you buy another app, check what your job management software shipped this year."
+   }
+  ],
+  "linkedin": "Hot take: the most underused AI tool in most aircon businesses is one they already pay for.\n\nJob management software has been shipping AI features since 2023. ServiceM8, for example, now has a writing helper for emails, texts and quote descriptions, AI quoting that draws on your job history, and Auto-Invoice, which drafts an invoice from a completed job. ServiceM8 says more than 30% of invoices drafted with Auto-Invoice get used as-is. simPRO, Fergus, Tradify and AroFlo all have their own roadmaps, so check yours.\n\nMeanwhile it's easy to end up trialling a new standalone AI app every month, each with its own login, its own copy of your customer list and its own subscription.\n\nThe fair counterpoint: built-in AI is usually narrower than a general assistant like ChatGPT or Claude, and some of the most useful ideas need a custom workflow that no single app covers. That's real.\n\nBut the order matters. Use the AI that's already connected to your jobs, customers and prices first. Add a general assistant for writing and thinking. Build custom automations last, for the gaps that are left.\n\nSunday homework: open your job software's release notes from the last 12 months and search for \"AI\".\n\nSources: ServiceM8 product pages and AI announcements.",
+  "facebook": "Sunday thought: the most underused AI tool in your aircon business is probably one you already pay for.\n\nMost job management software has added AI over the last couple of years. ServiceM8, for one, can now draft quotes, invoices and customer messages. Before signing up for another app, check your job software's release notes for anything with \"AI\" in it.",
+  "instagram": "The most underused AI tool in your business is probably one you already pay for.\n\nJob management software has been adding AI since 2023: quote drafting, auto-invoicing, message writing. ServiceM8 says more than 30% of invoices drafted by its Auto-Invoice get used as-is. Before you buy another app, check what yours shipped this year.\n\n#airconditioning #hvacbusiness #aitools #tradietech #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://www.servicem8.com/ai-job-management-software-for-trade-contractors",
+   "https://www.servicem8.com/articles/field-service-management-with-ai"
+  ]
+ }
+]

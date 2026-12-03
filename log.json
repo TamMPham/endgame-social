@@ -1,0 +1,179 @@
+{
+ "about": "Running log of published topics and verified sources. The weekly autopilot reads this to avoid repeating a topic within 8 weeks and appends each week it schedules.",
+ "weeks": [
+  {
+   "monday": "2026-12-07",
+   "status": "written",
+   "posts": [
+    {
+     "date": "2026-12-07",
+     "slug": "chatgpt-business-profiles",
+     "pillar": "AI Brief",
+     "topic": "OpenAI Businesses in ChatGPT / Business Hub (beta, 10 Nov 2026): claim profile, insights; test AI answers; consistent info"
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "heatwave-mode-automation",
+     "pillar": "Automation Teardown",
+     "topic": "Heatwave mode: forecast-triggered workflow (team alert, opted-in customer texts, voicemail/banner, ad budget) with Spam Act guardrails"
+    },
+    {
+     "date": "2026-12-09",
+     "slug": "ask-maps-reviews",
+     "pillar": "Getting Found",
+     "topic": "Google Ask Maps (AU, Aug 2026) summarises review content; shape reviews: specifics, detailed replies, recency, GBP fields"
+    },
+    {
+     "date": "2026-12-10",
+     "slug": "voice-note-to-quote-prompt",
+     "pillar": "Prompt Lab",
+     "topic": "ChatGPT prompt: site voice note to homeowner quote summary, with never-invent guardrail; privacy note; ServiceTitan 63%/38% AI gap"
+    },
+    {
+     "date": "2026-12-11",
+     "slug": "ai-training-gap",
+     "pillar": "The Numbers",
+     "topic": "OpenAI-commissioned AU SME survey: 7 in 10 no AI training; 74% of users save 1hr+/week; barriers privacy 39%, quality 35%, tools 30%; CommBank masterclass"
+    },
+    {
+     "date": "2026-12-12",
+     "slug": "fake-invoice-scams",
+     "pillar": "Tech Risk",
+     "topic": "Payment redirection scams ($166.8M AU losses 2025, +9.3%); five fixes: MFA, payment links, invoice line, call-back, SPF/DKIM/DMARC"
+    },
+    {
+     "date": "2026-12-13",
+     "slug": "ai-you-already-pay-for",
+     "pillar": "Hot Take",
+     "topic": "Hot take: most underused AI tool is in the job management software you already pay for (ServiceM8 writing helper, AI quoting, Auto-Invoice 30% as-is)"
+    }
+   ]
+  }
+ ],
+ "verified_facts": [
+  {
+   "fact": "OpenAI launched Businesses in ChatGPT (beta) on 10 Nov 2026: claim profile via Business Hub (chatgpt.com/business-hub), verification required, update key details and product feeds; aggregated insights: mentions, website clicks, discovery topics (thresholds apply); 1.2B weekly ChatGPT users; OpenAI does not claim profiles improve recommendations; 19 Nov update extended Business Agents to eligible ecommerce/online-service businesses outside US",
+   "source": "https://openai.com/index/introducing-businesses-chatgpt/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "ChatGPT location sharing (opt-in) rolled out 26 Mar 2026 for local recommendations",
+   "source": "https://ppc.land/chatgpt-quietly-rolled-out-location-sharing-and-local-search-may-never-be-the-same/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "Google Ask Maps (Gemini in Google Maps) launched US Mar 2026; rolled out in Australia from 7 Aug 2026; uses review content to answer questions and summarises review sentiment",
+   "source": "https://blog.google/intl/en-au/products/explore-get-answers/ask-maps-australia/ ; https://tech.yahoo.com/general/articles/google-maps-picks-gemini-integration-140022479.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "Google AI Mode launched in Australia 8 Oct 2025 (English)",
+   "source": "https://blog.google/intl/en-au/products/explore-get-answers/ai-mode-in-australia/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "OpenAI-commissioned survey of 1,000+ AU SMEs (Dynamic Business, 6 Sep 2026): 62% say quoting/invoicing/scheduling takes more of their week than the work; 7 in 10 no formal AI instruction; AI users: 74% save 1h+/week, 26% save 7h+; non-user barriers: privacy 39%, output quality 35%, not knowing tools 30%, lack of knowledge 29%; construction: 45% lost work to slow response, 60% think AI could streamline job management. CommBank Business Masterclass AI series for tradies; eligible CommBank sole traders/single-director companies get 2 free ChatGPT business users for 60 days",
+   "source": "https://dynamicbusiness.com/article/commbank-and-openai-are-betting-ai-can-fix-the-tradie-admin-problem",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "ServiceM8 AI: writing helper, AI quoting from job history, Auto-Invoice (ServiceM8 says 30%+ of Auto-Invoice drafts accepted as-is), Phone Agent, Office Agent; AI in app since 2023; plans A$29/A$79",
+   "source": "https://www.servicem8.com/articles/field-service-management-with-ai ; https://www.usecarly.com/blog/servicem8-ai/",
+   "checked": "2026-12-03",
+   "expires": "2027-01-03"
+  },
+  {
+   "fact": "Payment redirection scams cost Australians $166.8M in 2025, up 9.3%; total scam losses $2.18B; small businesses lodged 2,228 reports with $9.5M losses; false billing most reported small-business scam type (NASC Targeting Scams 2025)",
+   "source": "https://itwire.com/business-it-news/security/scams-awareness-week-what-australians-need-to-know-in-2026",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "Spam Act 2003 covers SMS/email/IM commercial messages: consent required (business must prove it), accurate sender ID, functional unsubscribe honoured within 5 working days. Since 1 Jul 2026 branded SMS sender IDs must be on the SMS Sender ID Register (unregistered show as Unverified)",
+   "source": "https://www.acma.gov.au/avoid-sending-spam ; https://business.gov.au/marketing-and-advertising/promoting-your-business-by-email-or-text-messages ; https://sinch.com/engage/resources/sms-compliance/sms-marketing-laws-australia/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "PeakSmart (Energex/Ergon) cashback closed: installs by 30 Nov 2025, claims by 31 Dec 2025. Do not promote as current",
+   "source": "https://www.energex.com.au/manage-your-energy/cashback-rewards-program/peaksmart-air-conditioning/peaksmart-air-conditioning-rewards",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "BOM (26 Nov 2026): Dec-Feb max and min temps very likely above average (>80% chance) across almost all of Australia; Dec wetter signal across much of QLD",
+   "source": "https://www.bom.gov.au/climate/ahead/outlooks/index.shtml",
+   "checked": "2026-12-03",
+   "expires": "2027-02-28"
+  },
+  {
+   "fact": "HBR 2011 (Oldroyd et al., 1.25M leads): contacting within an hour ~7x as likely to qualify vs an hour later; 60x vs 24h+",
+   "source": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "OpenAI-commissioned survey of 1,000+ AU SMEs (reported 6 Sep 2026): 45% of construction respondents lost potential work due to slow response",
+   "source": "https://dynamicbusiness.com/article/commbank-and-openai-are-betting-ai-can-fix-the-tradie-admin-problem",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "BrightLocal LCRS 2026 (1,002 US adults): 97% read reviews; 74% care about reviews from last 3 months; 31% only use 4.5+ stars (17% in 2025); 47% won't use a business with <20 reviews; 89% expect owner responses; 45% use AI for local recs (6% in 2025)",
+   "source": "https://www.brightlocal.com/learn/local-consumer-review-survey/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "BrightLocal Consumer Search Behavior 2026 (US): 72% look at three or fewer businesses; 28% decide in under 5 minutes; top factors: complete info 32%, reviews 30%, clear pricing 29%",
+   "source": "https://www.brightlocal.com/resources/9-essential-stats-convincing-smbs-invest-local-search/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "From 1 Jul 2024: import/manufacture of small single-head splits, portables, window/wall ACs using refrigerant >750 GWP banned. From 1 Jul 2025: multi-head split and VRF outdoor units (<=2.6 kg charge) >750 GWP banned. R410A GWP 2088",
+   "source": "https://www.nationalepa.gov.au/node/327 ; https://hvacrnews.com.au/regulations/new-restrictions-for-multi-head-splits-and-vrf-systems/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "HFC phase-down: bulk HFC import quotas from 1 Jan 2018; phase-down not phase-out; existing equipment not affected; 85% reduction by 2036",
+   "source": "https://www.agriculture.gov.au/sites/default/files/documents/fs-hfc-quick-facts.pdf",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "Solar Victoria: reverse-cycle system >15 years old typically uses more than 3x the energy of a modern one",
+   "source": "https://www.solar.vic.gov.au/home-heating-and-cooling-upgrades-buyers-guide/section-1-about-reverse-cycle-air-conditioners",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "ServiceTitan 2026 AU State of the Trades (1,000+ leaders): 57% rank billing/AR #1 pain point (20% prior year); 63% see AI as relevant, 38% adopted",
+   "source": "https://www.servicetitan.com/podcasts/australian-state-of-the-trades-report-interview",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "ServiceTitan 2025 AU Tradies Market Report (1,025, Thrive Analytics, Mar-Apr 2025): ~3/4 price on time and materials; 51% flat rate for some services; 39% gross margins 21-30%; 57% say lack of tech training blocks upselling; 40% need more tech training; 43% basic software or pen and paper; word of mouth 70%, website 76%, Google Ads 29%",
+   "source": "https://www.servicetitan.com/blog/australian-tradies-market-report-2025",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "ARC: Restricted 'Splits' licence covers single-head splits up to 18 kW; adding refrigerant needs RTA affiliation; businesses acquiring/possessing refrigerant need an RTA",
+   "source": "https://arctick.org/media/42753/arc5919_factsheet13_web.pdf ; https://www.nationalepa.gov.au/node/330",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "ARC retail program (May 2026, runs to Nov 2026) tells split-system buyers that licensed technicians are required for install/uninstall; 1.14M split units sold in 2022 (Cold Hard Facts 4)",
+   "source": "https://www.refindustry.com/news/market-news/arc-launches-australia-retail-program-for-licensed-technicians/",
+   "checked": "2026-12-03"
+  },
+  {
+   "fact": "CHOICE (May 2026): running a reverse-cycle AC all year can cost less than an electric heater for three winter months; RC units $600-$5,550 plus installation",
+   "source": "https://www.choice.com.au/about-us/media/media-releases/2026/may/97-of-consumers-report-household-bills-have-increased-over-the-past-year",
+   "checked": "2026-12-03"
+  }
+ ],
+ "topic_ideas_not_yet_used": [
+  "SMS Sender ID Register (since 1 Jul 2026): what aircon businesses texting customers must do",
+  "Yelp data and Request a Quote inside ChatGPT (US now, watch for AU)",
+  "Missed-call text-back automation teardown",
+  "Quote follow-up sequence automation (day 2 / day 5) with reply detection",
+  "Service-due reminders from install dates in job software",
+  "Prompt: reply to a 1-star review without making it worse",
+  "Prompt: explain R32 vs R410A to a homeowner in plain English",
+  "Your job software already knows your busiest hours: pulling a report",
+  "AI voice-clone scam calls pretending to be suppliers or staff",
+  "Wi-Fi aircon units and remote diagnostics: what homeowners will ask"
+ ]
+}
