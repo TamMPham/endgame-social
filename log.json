@@ -1,55 +1,5 @@
 {
- "about": "Running log of published topics and verified sources. The weekly autopilot reads this to avoid repeating a topic within 8 weeks and appends each week it schedules.",
- "weeks": [
-  {
-   "monday": "2026-12-07",
-   "status": "written",
-   "posts": [
-    {
-     "date": "2026-12-07",
-     "slug": "chatgpt-business-profiles",
-     "pillar": "AI Brief",
-     "topic": "OpenAI Businesses in ChatGPT / Business Hub (beta, 10 Nov 2026): claim profile, insights; test AI answers; consistent info"
-    },
-    {
-     "date": "2026-12-08",
-     "slug": "heatwave-mode-automation",
-     "pillar": "Automation Teardown",
-     "topic": "Heatwave mode: forecast-triggered workflow (team alert, opted-in customer texts, voicemail/banner, ad budget) with Spam Act guardrails"
-    },
-    {
-     "date": "2026-12-09",
-     "slug": "ask-maps-reviews",
-     "pillar": "Getting Found",
-     "topic": "Google Ask Maps (AU, Aug 2026) summarises review content; shape reviews: specifics, detailed replies, recency, GBP fields"
-    },
-    {
-     "date": "2026-12-10",
-     "slug": "voice-note-to-quote-prompt",
-     "pillar": "Prompt Lab",
-     "topic": "ChatGPT prompt: site voice note to homeowner quote summary, with never-invent guardrail; privacy note; ServiceTitan 63%/38% AI gap"
-    },
-    {
-     "date": "2026-12-11",
-     "slug": "ai-training-gap",
-     "pillar": "The Numbers",
-     "topic": "OpenAI-commissioned AU SME survey: 7 in 10 no AI training; 74% of users save 1hr+/week; barriers privacy 39%, quality 35%, tools 30%; CommBank masterclass"
-    },
-    {
-     "date": "2026-12-12",
-     "slug": "fake-invoice-scams",
-     "pillar": "Tech Risk",
-     "topic": "Payment redirection scams ($166.8M AU losses 2025, +9.3%); five fixes: MFA, payment links, invoice line, call-back, SPF/DKIM/DMARC"
-    },
-    {
-     "date": "2026-12-13",
-     "slug": "ai-you-already-pay-for",
-     "pillar": "Hot Take",
-     "topic": "Hot take: most underused AI tool is in the job management software you already pay for (ServiceM8 writing helper, AI quoting, Auto-Invoice 30% as-is)"
-    }
-   ]
-  }
- ],
+ "about": "Running log of scheduled posts, topics and verified facts. The autopilot reads it to find the last scheduled date and to avoid repeating a topic within 8 weeks.",
  "verified_facts": [
   {
    "fact": "OpenAI launched Businesses in ChatGPT (beta) on 10 Nov 2026: claim profile via Business Hub (chatgpt.com/business-hub), verification required, update key details and product feeds; aggregated insights: mentions, website clicks, discovery topics (thresholds apply); 1.2B weekly ChatGPT users; OpenAI does not claim profiles improve recommendations; 19 Nov update extended Business Agents to eligible ecommerce/online-service businesses outside US",
@@ -175,5 +125,63 @@
   "Your job software already knows your busiest hours: pulling a report",
   "AI voice-clone scam calls pretending to be suppliers or staff",
   "Wi-Fi aircon units and remote diagnostics: what homeowners will ask"
+ ],
+ "posts": [
+  {
+   "date": "2026-12-03",
+   "slug": "chatgpt-business-profiles",
+   "pillar": "AI Brief",
+   "topic": "OpenAI Businesses in ChatGPT / Business Hub (beta, 10 Nov 2026): claim profile, insights; test AI answers; consistent info",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "ai-training-gap",
+   "pillar": "The Numbers",
+   "topic": "OpenAI-commissioned AU SME survey: 7 in 10 no AI training; 74% of users save 1hr+/week; barriers privacy 39%, quality 35%, tools 30%; CommBank masterclass",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "fake-invoice-scams",
+   "pillar": "Tech Risk",
+   "topic": "Payment redirection scams ($166.8M AU losses 2025, +9.3%); five fixes: MFA, payment links, invoice line, call-back, SPF/DKIM/DMARC",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "ai-you-already-pay-for",
+   "pillar": "Hot Take",
+   "topic": "Hot take: most underused AI tool is in the job management software you already pay for (ServiceM8 writing helper, AI quoting, Auto-Invoice 30% as-is)",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "heatwave-mode-automation",
+   "pillar": "Automation Teardown",
+   "topic": "Heatwave mode: forecast-triggered workflow (team alert, opted-in customer texts, voicemail/banner, ad budget) with Spam Act guardrails",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "slug": "ask-maps-reviews",
+   "pillar": "Getting Found",
+   "topic": "Google Ask Maps (AU, Aug 2026) summarises review content; shape reviews: specifics, detailed replies, recency, GBP fields",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "voice-note-to-quote-prompt",
+   "pillar": "Prompt Lab",
+   "topic": "ChatGPT prompt: site voice note to homeowner quote summary, with never-invent guardrail; privacy note; ServiceTitan 63%/38% AI gap",
+   "batch": "batches/2026-12-03.json",
+   "status": "pending"
+  }
  ]
 }
