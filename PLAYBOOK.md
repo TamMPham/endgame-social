@@ -92,4 +92,4 @@ Swap days when news makes something urgent. Never repeat a topic within 8 weeks;
 
 ## Schedule
 
-One post per day on all three platforms at 6:30am Brisbane time (AEST, UTC+10). A weekly autopilot run every Thursday writes, renders and schedules the following Monday to Sunday, leaving a 4-day window to edit or delete posts in GHL Social Planner before they go out.
+One post per day on all three platforms at 6:30am Brisbane time (AEST, UTC+10). The autopilot (AUTOPILOT.md) runs every Sunday and Wednesday and tops the queue up to about 10 days ahead, so posts always sit in GHL Social Planner for several days before they go out and can be edited or deleted there.

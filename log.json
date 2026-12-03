@@ -133,7 +133,7 @@
    "pillar": "AI Brief",
    "topic": "OpenAI Businesses in ChatGPT / Business Hub (beta, 10 Nov 2026): claim profile, insights; test AI answers; consistent info",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-04",
@@ -141,7 +141,7 @@
    "pillar": "The Numbers",
    "topic": "OpenAI-commissioned AU SME survey: 7 in 10 no AI training; 74% of users save 1hr+/week; barriers privacy 39%, quality 35%, tools 30%; CommBank masterclass",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-05",
@@ -149,7 +149,7 @@
    "pillar": "Tech Risk",
    "topic": "Payment redirection scams ($166.8M AU losses 2025, +9.3%); five fixes: MFA, payment links, invoice line, call-back, SPF/DKIM/DMARC",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-06",
@@ -157,7 +157,7 @@
    "pillar": "Hot Take",
    "topic": "Hot take: most underused AI tool is in the job management software you already pay for (ServiceM8 writing helper, AI quoting, Auto-Invoice 30% as-is)",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-07",
@@ -165,7 +165,7 @@
    "pillar": "Automation Teardown",
    "topic": "Heatwave mode: forecast-triggered workflow (team alert, opted-in customer texts, voicemail/banner, ad budget) with Spam Act guardrails",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-08",
@@ -173,7 +173,7 @@
    "pillar": "Getting Found",
    "topic": "Google Ask Maps (AU, Aug 2026) summarises review content; shape reviews: specifics, detailed replies, recency, GBP fields",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-09",
@@ -181,7 +181,7 @@
    "pillar": "Prompt Lab",
    "topic": "ChatGPT prompt: site voice note to homeowner quote summary, with never-invent guardrail; privacy note; ServiceTitan 63%/38% AI gap",
    "batch": "batches/2026-12-03.json",
-   "status": "pending"
+   "status": "scheduled"
   }
  ]
 }
