@@ -112,19 +112,71 @@
    "fact": "CHOICE (May 2026): running a reverse-cycle AC all year can cost less than an electric heater for three winter months; RC units $600-$5,550 plus installation",
    "source": "https://www.choice.com.au/about-us/media/media-releases/2026/may/97-of-consumers-report-household-bills-have-increased-over-the-past-year",
    "checked": "2026-12-03"
+  },
+  {
+   "fact": "Simpro Group JustDo AI operations agent (IT Brief, 12 Nov 2026): for Simpro, AroFlo and BigChange customers on Lightning plans; credit-based, still being developed; turns emailed repair requests into draft jobs (checks if customer exists), starts quotes from email/PDF/text with line items, bulk tasks, raises POs, flags/archives inactive customers, checks completed job cards; typed or spoken input; every action previewed, harder-to-reverse actions (e.g. quotes) need approval; works within user permissions; Simpro internal benchmark ~18.5 h/week admin per business; 24,000+ trade businesses",
+   "source": "https://itbrief.com.au/story/simpro-launches-justdo-ai-agent-for-trade-businesses",
+   "checked": "2026-12-09",
+   "expires": "2027-01-09"
+  },
+  {
+   "fact": "Google automated calls on behalf of customers (booking, wait times, price and availability): 'select regions and languages', US states listed; calls recorded; opt out via Business Profile > More > Business Profile settings > Advanced settings > 'Google automated calls and text messages' > 'Bookings and inquiries from customers' (verified profile needed). Decode Digital (Perth) reported seeing the agentic calling button in an Australian search ~16-17 Nov 2026 (outdoor blinds); no Google AU announcement",
+   "source": "https://support.google.com/business/answer/16190256 ; https://decodedigital.com.au/google-ai-calling-local-businesses-australia/",
+   "checked": "2026-12-09",
+   "expires": "2027-01-09"
+  },
+  {
+   "fact": "Google Business Profile AI-powered messaging pilot expanding (SERoundtable 29 Oct 2026): customers message via native messaging app from Search/Maps; AI agent answers routine questions, hands off; opt-in early access; RCS only; countries not stated (AU unconfirmed)",
+   "source": "https://www.seroundtable.com/google-business-profiles-ai-powered-messaging-42419.html",
+   "checked": "2026-12-09",
+   "expires": "2027-01-09"
+  },
+  {
+   "fact": "Privacy Act APP 1.7/1.8 automated decision-making transparency commenced 10 Dec 2026: APP entities must disclose in privacy policy the kinds of personal info used, decisions made solely by computer programs, and decisions substantially assisted, where decision could significantly affect individuals' rights/interests. Examples (Hall & Wilcox, 19 Nov 2026): recruitment software in hiring, eligibility assessment, automated pricing varying between consumers",
+   "source": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making ; https://hallandwilcox.com.au/news/new-privacy-rules-put-ai-and-automated-decision-making-under-the-spotlight/",
+   "checked": "2026-12-09"
+  },
+  {
+   "fact": "OAIC: small business = annual turnover $3M or less, generally not covered by Privacy Act; covered regardless if e.g. health service provider, trading in personal info, Commonwealth contractor, related to a covered business, opted in",
+   "source": "https://www.oaic.gov.au/privacy/privacy-for-organisations/small-business",
+   "checked": "2026-12-09"
+  },
+  {
+   "fact": "ASD Annual Cyber Threat Report 2025-26 (business.gov.au, 28 Oct 2026): average self-reported cost of cybercrime per report: small business $55,400, medium $141,300 (up 45%), large $148,100; 82,000+ cybercrime reports (one every 6 minutes); 1,500+ incidents (+20%); individuals $33,000",
+   "source": "https://business.gov.au/news/annual-cyber-threat-report-2025-26 ; https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/year-in-review",
+   "checked": "2026-12-09"
+  },
+  {
+   "fact": "Business Victoria AI scams guidance: AI may be used for voice cloning to imitate a manager; set approval processes for invoice payments and supplier bank detail changes; MFA; tell customers you'll never ask for passwords or one-time codes; contact organisations via official numbers; Stop. Check. Protect.",
+   "source": "https://business.vic.gov.au/learning-and-advice/hub/How-to-protect-your-small-business-from-AI-scams",
+   "checked": "2026-12-09"
+  },
+  {
+   "fact": "ACMA (MR 16/2026): from 1 Jul 2026 texts from unregistered branded sender IDs display 'Unverified' and are grouped with other unregistered senders incl. potential scams; customers may ignore or delete; register via telco or message provider",
+   "source": "https://www.acma.gov.au/articles/2026-05/small-businesses-and-community-groups-urged-act-sms-changes-1-july",
+   "checked": "2026-12-09"
+  },
+  {
+   "fact": "ACMA common issues: breaches can occur even if a message is mostly factual when it includes promotional or sales content; submitting an enquiry doesn't by itself mean marketing consent; people generally can't reply to an SMS with a Sender ID",
+   "source": "https://acma.gov.au/telemarketing-and-e-marketing-common-issues-and-mistakes",
+   "checked": "2026-12-09"
+  },
+  {
+   "fact": "ARC: R32 GWP 675 vs R410A 2088 (about 75% lower); AS/NZS ISO 817 classes R32 A2L lower flammability; refrigerant handling licence required; not a drop-in replacement for R410A",
+   "source": "https://arctick.org/information/r32/",
+   "checked": "2026-12-09"
   }
  ],
  "topic_ideas_not_yet_used": [
-  "SMS Sender ID Register (since 1 Jul 2026): what aircon businesses texting customers must do",
   "Yelp data and Request a Quote inside ChatGPT (US now, watch for AU)",
-  "Missed-call text-back automation teardown",
   "Quote follow-up sequence automation (day 2 / day 5) with reply detection",
   "Service-due reminders from install dates in job software",
   "Prompt: reply to a 1-star review without making it worse",
-  "Prompt: explain R32 vs R410A to a homeowner in plain English",
   "Your job software already knows your busiest hours: pulling a report",
-  "AI voice-clone scam calls pretending to be suppliers or staff",
-  "Wi-Fi aircon units and remote diagnostics: what homeowners will ask"
+  "Wi-Fi aircon units and remote diagnostics: what homeowners will ask",
+  "Google Business Profile AI-powered messaging (pilot, RCS; check AU availability before using)",
+  "Meta AI business agent in WhatsApp Business: what it can answer for a trade business (check AU availability and date)",
+  "Quote follow-up sequence for summer install quotes (day 2 / day 5, stop on reply)"
  ],
  "posts": [
   {
@@ -182,6 +234,86 @@
    "topic": "ChatGPT prompt: site voice note to homeowner quote summary, with never-invent guardrail; privacy note; ServiceTitan 63%/38% AI gap",
    "batch": "batches/2026-12-03.json",
    "status": "scheduled"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "simpro-justdo-agent",
+   "pillar": "AI Brief",
+   "topic": "Simpro Group JustDo AI operations agent (Simpro, AroFlo, BigChange Lightning plans; reported 12 Nov 2026): drafts jobs from emails, quotes from email/PDF, POs, job card checks; previews and approvals; credits",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "five-minute-decision",
+   "pillar": "The Numbers",
+   "topic": "BrightLocal Consumer Search Behavior 2026 (US): 28% decide in under 5 minutes, 72% look at 3 or fewer businesses; complete info 32%, clear pricing 29%; three checks before summer",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "voice-clone-scams",
+   "pillar": "Tech Risk",
+   "topic": "AI voice-clone scam calls impersonating the owner or a supplier; ASD ACTR 2025-26 small business average cybercrime cost $55,400; four habits: call back, second approver, code word, tell customers",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "compliance-plate-photo",
+   "pillar": "Hot Take",
+   "topic": "Hot take: best AI prep is a photo of the compliance plate on every job (model, serial, refrigerant, install date); agents work from job history; counterpoint: December admin load",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "privacy-automated-decisions",
+   "pillar": "AI Brief",
+   "topic": "Privacy Act APP 1 automated decision-making transparency (commenced 10 Dec 2026): who it applies to ($3M small business exemption), what to disclose, examples (recruitment screening, pricing), steps",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-15",
+   "slug": "missed-call-text-back",
+   "pillar": "Automation Teardown",
+   "topic": "Missed-call text-back automation: webhook trigger, mobile filter, job software lookup, factual text, log enquiry, 30-min escalation; Spam Act guardrail (no promo content, missed call is not consent), reply-able number",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-16",
+   "slug": "google-ai-calls",
+   "pillar": "Getting Found",
+   "topic": "Google automated calls on behalf of customers (price/availability; US-only officially; Perth sighting mid-Nov 2026); Business Profile setting 'Bookings and inquiries from customers'; brief phones; price range ready",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "r32-explainer-prompt",
+   "pillar": "Prompt Lab",
+   "topic": "Prompt: answer 'is my aircon gas being banned?' from a checked fact sheet (R32 GWP 675 vs R410A 2088; >750 GWP import bans Jul 2024/Jul 2025; existing equipment not affected; R32 A2L, licensed tech)",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "billing-pain-point",
+   "pillar": "The Numbers",
+   "topic": "ServiceTitan 2026 AU State of the Trades: 57% rank billing/AR #1 pain point (20% prior year); get paid before Christmas shutdown: invoice from the van, card links, auto reminders, Monday overdue report; ServiceM8 Auto-Invoice",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "sms-sender-id-unverified",
+   "pillar": "Tech Risk",
+   "topic": "SMS Sender ID Register (since 1 Jul 2026): unregistered branded sender IDs show 'Unverified'; test, register via provider or send from a number; holiday-hours texts vs marketing under Spam Act",
+   "batch": "batches/2026-12-10.json",
+   "status": "rendered"
   }
  ]
 }

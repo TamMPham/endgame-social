@@ -1,0 +1,512 @@
+[
+ {
+  "date": "2026-12-10",
+  "slug": "simpro-justdo-agent",
+  "pillar": "AI Brief",
+  "accent": "ice",
+  "theme": "dark",
+  "topic": "Simpro Group JustDo AI operations agent (Simpro, AroFlo, BigChange Lightning plans; reported 12 Nov 2026): drafts jobs from emails, quotes from email/PDF, POs, job card checks; previews and approvals; credits",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Your job software is getting an **AI office assistant**.",
+    "sub": "What Simpro Group announced in November for Simpro and AroFlo users, and how to test it safely."
+   },
+   {
+    "type": "point",
+    "kicker": "Nov 2026 · Simpro Group",
+    "title": "What launched",
+    "body": "JustDo, an AI agent for Simpro, AroFlo and BigChange customers on **Lightning plans**. You ask in plain words, typed or spoken, and it does the admin inside the software."
+   },
+   {
+    "type": "point",
+    "title": "What it can do",
+    "body": "Turn an emailed repair request into a draft job. Start a quote from an email or PDF. Raise purchase orders for jobs that need gear. Check completed job cards **before the customer sees them**."
+   },
+   {
+    "type": "stat",
+    "big": "18.5",
+    "title": "hours a week of admin per trade business, by **Simpro's own benchmark**.",
+    "body": "That's the time an agent like this is aimed at.",
+    "source": "IT Brief Australia, 12 Nov 2026"
+   },
+   {
+    "type": "point",
+    "title": "The guardrails are built in",
+    "body": "Every action is previewed before it's saved. Harder-to-reverse actions, like quotes, need **a person to approve**. It only works within each user's existing permissions."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Test it on one task",
+    "body": "Ask what your plan includes and how credits are charged. Then try one job, like emailed repair requests to draft jobs, and **check every preview** for a month."
+   },
+   {
+    "type": "close",
+    "title": "An agent works from your records. **Clean records, better drafts.**",
+    "body": "On other software? Check its release notes for agent features. Save this for later."
+   }
+  ],
+  "linkedin": "Brisbane-founded Simpro Group has announced JustDo, an AI operations agent that works inside Simpro, AroFlo and BigChange. IT Brief reported the launch on 12 November.\n\nInstead of clicking through screens, you tell the software what you want, typed or spoken, and the agent does the admin. The examples Simpro gives map neatly onto an aircon business in December: turn an emailed repair request into a draft job and check whether the customer already exists, start a quote from an email or PDF, raise purchase orders for jobs that need materials, and check completed job cards before they go to the customer.\n\nSimpro's own benchmark puts admin at about 18.5 hours a week per trade business. That's the time this is pitched at.\n\nThe design choices are worth copying whatever software you use. Every action is previewed before it's saved. Harder-to-reverse actions such as quotes need a person to approve them. The agent works inside each user's existing permissions, and a side panel shows what it's doing and why.\n\nThere are caveats. It's for customers on the Lightning plans, it runs on credits, and Simpro says it's still being developed. Ask what your plan includes and what a typical month of credits costs before you lean on it.\n\nIf you're on Simpro or AroFlo, pick one repetitive task, test it through the busy weeks, and check every preview. If you're on something else, look through your software's release notes for agent features.\n\nSource: IT Brief Australia, Simpro launches JustDo AI agent for trade businesses (12 Nov 2026).",
+  "facebook": "For anyone running Simpro or AroFlo: Simpro Group has announced JustDo, an AI agent that does admin inside the software when you ask in plain words. Think an emailed repair request turned into a draft job, or an email or PDF turned into a draft quote. Every action is previewed, and quotes need a person to approve them. It's for Lightning plans and runs on credits, so ask what yours includes before the busy weeks. Swipe for what it does and how to test it safely.",
+  "instagram": "Your job software is getting an AI office assistant.\n\nSimpro Group has announced JustDo, an AI agent inside Simpro, AroFlo and BigChange. Ask it in plain words and it drafts jobs from emailed repair requests, starts quotes from emails or PDFs, raises purchase orders and checks job cards before they go out. Every action is previewed, and quotes need a person to approve them (IT Brief, 12 Nov 2026).\n\nSwipe for the guardrails and a safe way to test it.\n\n#airconditioning #hvacbusiness #aitools #tradietech #businessautomation #tradiesofaustralia",
+  "sources": [
+   "https://itbrief.com.au/story/simpro-launches-justdo-ai-agent-for-trade-businesses"
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "five-minute-decision",
+  "pillar": "The Numbers",
+  "accent": "numbers",
+  "theme": "paper",
+  "topic": "BrightLocal Consumer Search Behavior 2026 (US): 28% decide in under 5 minutes, 72% look at 3 or fewer businesses; complete info 32%, clear pricing 29%; three checks before summer",
+  "slides": [
+   {
+    "type": "stat",
+    "big": "28%",
+    "title": "of people choosing a local business decide in **under five minutes**.",
+    "body": "72% look at three or fewer businesses before they pick one.",
+    "source": "BrightLocal Consumer Search Behavior Survey 2026 (US)"
+   }
+  ],
+  "linkedin": "BrightLocal's 2026 consumer search research found 28% of people decide which local business to use in under five minutes, and 72% look at three or fewer businesses before choosing. It's US data, so treat it as directional, but anyone who has run an aircon business through a heatwave will recognise the pattern.\n\nWhen a unit dies on a 38 degree afternoon, the homeowner isn't comparing ten quotes. They look at a handful of names, ring one or two, and book whoever gives them a clear answer first.\n\nThe same research found complete business information was the top deciding factor (32%), with clear pricing close behind (29%). Both are things you can fix this week, before the summer rush peaks.\n\nThree checks for Friday:\n1. Ring your own business number from a mobile while you're on a job. Does it get answered, or diverted somewhere that promises a callback time?\n2. Open your Google Business Profile and website side by side. Do the hours and service areas match, and do they include your after-hours and weekend rules?\n3. Give people a starting point on price. A \"from\" price for common jobs, or a short note on what changes the price, answers the question most callers are about to ask.\n\nIf most people only look at three businesses, summer comes down to being one of the three and being the easiest one to say yes to.\n\nSource: BrightLocal, Consumer Search Behavior Survey 2026 (US).",
+  "facebook": "Quick one for Friday. US research from BrightLocal found 28% of people decide which local business to use in under five minutes, and 72% only look at three or fewer. In a heatwave that's probably generous. Ring your own number from a mobile today and see what a customer gets. If it rings out with no callback promise, the job goes to whoever's next on their list.",
+  "instagram": "28% of people choosing a local business decide in under five minutes.\n\nAnd 72% look at three or fewer businesses before they pick (BrightLocal 2026, US data). In a heatwave, homeowners ring a couple of names and book whoever gives a clear answer first. Complete business info and clear pricing were among the top deciding factors.\n\nThis week, ring your own number from a mobile, check your hours and service areas match everywhere, and give people a \"from\" price for common jobs.\n\n#airconditioning #hvacbusiness #localseo #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://www.brightlocal.com/resources/9-essential-stats-convincing-smbs-invest-local-search/"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "voice-clone-scams",
+  "pillar": "Tech Risk",
+  "accent": "risk",
+  "theme": "dark",
+  "topic": "AI voice-clone scam calls impersonating the owner or a supplier; ASD ACTR 2025-26 small business average cybercrime cost $55,400; four habits: call back, second approver, code word, tell customers",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "That urgent call from ‘the boss’ might be **AI**.",
+    "sub": "Voices can now be cloned. Four habits that stop a fake call costing you money."
+   },
+   {
+    "type": "point",
+    "title": "How it plays out",
+    "body": "The office gets a call that sounds like the owner, or the wholesaler rep you deal with every week. It's urgent: pay this deposit, or update the bank details. **The voice is generated.**",
+    "source": "Business Victoria warns AI voice cloning is used to imitate managers"
+   },
+   {
+    "type": "stat",
+    "big": "$55k",
+    "title": "average cost of a cybercrime for an **Australian small business** ($55,400).",
+    "source": "ASD Annual Cyber Threat Report 2025-26, via business.gov.au"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Hang up and call back",
+    "body": "Any request to move money or change bank details: end the call and ring **the number you already have**. Never the one they give you."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Two people for big payments",
+    "body": "Set a dollar amount above which **a second person approves**. Scammers count on one person acting alone under pressure."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Agree a code word",
+    "body": "A word your team uses for genuine urgent requests, kept out of email and off the job board. **No code word, no payment.**"
+   },
+   {
+    "type": "point",
+    "num": "04",
+    "title": "Tell your customers too",
+    "body": "On invoices and your website: how you'll contact them, and that you'll **never ask for passwords** or one-time codes.",
+    "source": "Business Victoria, small business AI scam guidance"
+   },
+   {
+    "type": "close",
+    "title": "Urgent plus money means **slow down**.",
+    "body": "Save this and run through it at your next toolbox talk."
+   }
+  ],
+  "linkedin": "A week ago we wrote that a 30-second phone call is still the best filter for fake invoices. That holds, with one tweak worth making before the Christmas rush: it has to be a call you make, on a number you already have.\n\nThe reason is voice cloning. Business Victoria's scam guidance warns that AI can be used to clone a voice and imitate a manager. A typical version for a trade business: the office gets a call that sounds like the owner, or like the wholesaler rep they deal with every week. It's urgent. Pay this deposit now, or update the bank details before the stock goes.\n\nIt's worth taking seriously. The Australian Signals Directorate's latest Annual Cyber Threat Report puts the average self-reported cost of a cybercrime for a small business at $55,400.\n\nFour habits that stop a fake call:\n1. Any request to move money or change bank details, hang up and ring back on the number you already have.\n2. Above a dollar amount you set, a second person approves the payment.\n3. Agree a code word for genuine urgent requests, and keep it out of email.\n4. Tell customers how you'll contact them, and that you'll never ask for passwords or one-time codes.\n\nAll four are free. The hard part is making sure everyone in the office knows the rule, including whoever answers the phone while you're on a roof.\n\nSources: Business Victoria, How to protect your small business from AI scams; ASD Annual Cyber Threat Report 2025-26 (via business.gov.au, 28 Oct 2026).",
+  "facebook": "Saturday safety check. AI can now copy a voice well enough to sound like you, or like your wholesaler rep. If the office gets an urgent call asking to pay a deposit or change bank details, hang up and ring back on the number you already have. Add a second approver for big payments and a code word for genuine emergencies. The average cybercrime now costs an Australian small business $55,400 (ASD Cyber Threat Report 2025-26).",
+  "instagram": "That urgent call from 'the boss' might be AI.\n\nVoice cloning means a caller can sound like the owner or your wholesaler rep. The average cybercrime costs an Australian small business $55,400 (ASD Cyber Threat Report 2025-26).\n\nFour habits make it much harder to pull off. Call back on the number you already have, get two people to sign off big payments, agree a team code word, and tell customers how you'll actually contact them.\n\nSwipe for the details and run through them at your next toolbox talk.\n\n#airconditioning #hvacbusiness #cybersecurity #smallbusinessaustralia #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://business.vic.gov.au/learning-and-advice/hub/How-to-protect-your-small-business-from-AI-scams",
+   "https://business.gov.au/news/annual-cyber-threat-report-2025-26"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "compliance-plate-photo",
+  "pillar": "Hot Take",
+  "accent": "team",
+  "theme": "paper",
+  "topic": "Hot take: best AI prep is a photo of the compliance plate on every job (model, serial, refrigerant, install date); agents work from job history; counterpoint: December admin load",
+  "slides": [
+   {
+    "type": "statement",
+    "title": "Before you buy an AI agent, **photograph the compliance plate** on every job.",
+    "body": "AI can only work with the job history you've kept. For an aircon business, that starts with what's installed and when."
+   }
+  ],
+  "linkedin": "Our hot take for this Sunday is that the best AI preparation an aircon business can do this summer costs nothing. Photograph the compliance plate on every unit you touch, and make sure the model, serial, refrigerant and install date end up on the job record.\n\nAI is arriving inside job management software. Simpro Group announced an agent last month that drafts jobs and quotes from emails. Tools like that work from the records you've kept. An agent can draft a service-due reminder, check a warranty date or prep a tech for a callback only if the job history says what's on the wall and when it went in.\n\nFor an aircon business that history is unusually valuable. It tells you which customers have older R410A systems worth a conversation, and whose units are due for a service before the next heatwave.\n\nThere's a fair counterpoint. December is the worst month to ask techs for more admin, and some agents can already tidy records themselves, such as flagging inactive customers. Both true.\n\nSo keep it small. One photo of the plate, attached to the job, on new jobs only, with no going back over old records. By March you'll have a summer's worth of clean data, which is what the next round of AI tools will need from you.\n\nSunday homework: open five recent jobs and check whether a stranger could tell what's installed and when it went in.",
+  "facebook": "Sunday opinion. Before you spend money on any AI tool, get your techs to photograph the compliance plate on every unit they touch and attach it to the job. AI that drafts reminders, checks warranties or preps a callback only works if the job history says what's installed and when. December's a hard month to add admin, so start with new jobs only. By March you'll have a summer of clean records.",
+  "instagram": "Before you buy an AI agent, photograph the compliance plate on every job.\n\nAI tools inside job software can draft service reminders, check warranty dates and prep a tech for a callback. All of it depends on the job record saying what's installed and when. For an aircon business that means model, serial, refrigerant and install date.\n\nStart small. One photo, attached to the job, on new jobs only. By March you'll have a summer of clean records.\n\n#airconditioning #hvacbusiness #aitools #tradietech #tradiesofaustralia #smallbusinessaustralia",
+  "sources": [
+   "https://itbrief.com.au/story/simpro-launches-justdo-ai-agent-for-trade-businesses"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "privacy-automated-decisions",
+  "pillar": "AI Brief",
+  "accent": "ice",
+  "theme": "dark",
+  "topic": "Privacy Act APP 1 automated decision-making transparency (commenced 10 Dec 2026): who it applies to ($3M small business exemption), what to disclose, examples (recruitment screening, pricing), steps",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Privacy law now has a rule for **automated decisions**.",
+    "sub": "It started on 10 December. Whether it applies to your aircon business, and what to check if it does."
+   },
+   {
+    "type": "point",
+    "kicker": "10 Dec 2026 · OAIC",
+    "title": "What changed",
+    "body": "If software makes, or substantially helps make, a decision that could **significantly affect someone**, using their personal information, your privacy policy must now say so."
+   },
+   {
+    "type": "point",
+    "title": "What the policy must cover",
+    "body": "The kinds of personal information the program uses. The decisions it makes **on its own**. The decisions it substantially helps a person make."
+   },
+   {
+    "type": "point",
+    "title": "Who it applies to",
+    "body": "Businesses covered by the Privacy Act. Most with turnover of **$3 million or less** are exempt, unless something like a Commonwealth contract brings them in.",
+    "source": "OAIC, small business and the Privacy Act"
+   },
+   {
+    "type": "point",
+    "title": "What could count",
+    "body": "Lawyers point to recruitment software used in hiring and automated pricing that varies between customers. For an aircon business, **AI that screens tech applicants** is the likeliest.",
+    "source": "Hall & Wilcox, 19 Nov 2026"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "If you're covered",
+    "body": "List every tool that makes or shapes decisions about customers or applicants. Ask each vendor what personal information it uses. **Update your privacy policy.**"
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "If you're under $3M",
+    "body": "It isn't required, but the same list is good practice. The OAIC recommends **protecting personal information** whatever your size."
+   },
+   {
+    "type": "close",
+    "title": "Know which decisions your software **makes about people**.",
+    "body": "General information only. Save this for your next admin day."
+   }
+  ],
+  "linkedin": "Since last Thursday, 10 December, Australian privacy law has a rule aimed squarely at automated decisions, including the kind AI tools now make.\n\nUnder the amended Australian Privacy Principle 1, if a computer program makes or substantially assists a decision that could reasonably be expected to significantly affect someone, and it uses their personal information, your privacy policy has to disclose it. That means describing what personal information the program uses and which decisions it makes or substantially assists.\n\nFor many aircon businesses it won't apply directly. The Privacy Act generally doesn't cover small businesses with annual turnover of $3 million or less, though some are covered anyway, for example contractors under a Commonwealth contract or businesses related to one the Act covers.\n\nIf you are covered, the examples law firms point to include recruitment software used in hiring decisions and automated pricing that varies between customers. For most aircon businesses the likeliest one is AI that screens or ranks applicants for tech roles.\n\nTo get ready, list every tool that makes or shapes decisions about customers or job applicants. Ask each vendor what personal information it uses and how. Then add an automated decisions section to your privacy policy.\n\nIf you're under the threshold, the same list is still a useful exercise, and the OAIC recommends protecting personal information whatever your size.\n\nThis is general information. Get advice for your own situation.\n\nSources: OAIC; Hall & Wilcox (19 Nov 2026).",
+  "facebook": "Monday admin note. Since 10 December, businesses covered by the Privacy Act must say in their privacy policy when software makes, or substantially helps make, decisions that significantly affect people using their personal information. AI that screens job applicants is the obvious one for trade businesses. Most businesses under $3 million turnover are exempt, but if you're bigger it's worth listing your tools and updating the policy. General info only, so check with your adviser.",
+  "instagram": "Privacy law now has a rule for automated decisions.\n\nSince 10 December, businesses covered by the Privacy Act must disclose in their privacy policy when software makes, or substantially helps make, significant decisions about people using their personal information (OAIC). For an aircon business, AI that screens tech applicants is the likeliest example.\n\nMost businesses with turnover of $3 million or less are exempt. If you're bigger, list your tools, ask vendors what data they use and update your policy. General information only.\n\n#hvacbusiness #airconditioning #aitools #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making",
+   "https://www.oaic.gov.au/privacy/privacy-for-organisations/small-business",
+   "https://hallandwilcox.com.au/news/new-privacy-rules-put-ai-and-automated-decision-making-under-the-spotlight/"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "missed-call-text-back",
+  "pillar": "Automation Teardown",
+  "accent": "heat",
+  "theme": "dark",
+  "topic": "Missed-call text-back automation: webhook trigger, mobile filter, job software lookup, factual text, log enquiry, 30-min escalation; Spam Act guardrail (no promo content, missed call is not consent), reply-able number",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Missed calls can **text back** while you're on the roof.",
+    "sub": "A missed-call workflow for aircon businesses, step by step, with the Spam Act guardrail."
+   },
+   {
+    "type": "stat",
+    "big": "72%",
+    "title": "of people look at **three or fewer** businesses before they choose.",
+    "body": "Miss the call and the next name on their list is one tap away.",
+    "source": "BrightLocal Consumer Search Behavior Survey 2026 (US)"
+   },
+   {
+    "type": "flow",
+    "title": "The trigger",
+    "steps": [
+     {
+      "label": "Missed",
+      "text": "Your phone system flags an unanswered call to the business number"
+     },
+     {
+      "label": "Filter",
+      "text": "Skip withheld numbers and landlines. **Only mobiles** get a text"
+     },
+     {
+      "label": "Look up",
+      "text": "Check the number in your job software: existing customer or new enquiry?"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "The actions",
+    "steps": [
+     {
+      "label": "Text",
+      "text": "Within a minute: who you are, then **what's happening and what suburb?**"
+     },
+     {
+      "label": "Log",
+      "text": "Create an enquiry in your job software with the number and their reply"
+     },
+     {
+      "label": "Escalate",
+      "text": "No callback logged in 30 minutes? Alert the office or on-call tech"
+     }
+    ]
+   },
+   {
+    "type": "point",
+    "title": "The tools",
+    "body": "n8n or Make for the logic. An SMS provider. Your job software's API. First check that **your phone system can send a missed-call alert**, by webhook or email."
+   },
+   {
+    "type": "point",
+    "title": "The guardrails",
+    "body": "A missed call isn't consent to marketing. Keep the text about their call, **nothing promotional**, and keep the number off your marketing list. Send from a number they can reply to.",
+    "source": "ACMA, telemarketing and e-marketing common issues"
+   },
+   {
+    "type": "close",
+    "title": "The text holds your place **until you can ring back**.",
+    "body": "Save this for a quiet afternoon before January."
+   }
+  ],
+  "linkedin": "In a heatwave, plenty of calls arrive while everyone's in a roof space or up a ladder. Someone who gets voicemail can easily ring the next business instead, and BrightLocal's 2026 research found 72% of people look at three or fewer businesses before they choose.\n\nHere's the missed-call text-back we'd build before the January peak.\n\nThe trigger: your phone system flags an unanswered call to the business number, by webhook or email alert. Skip withheld numbers and landlines so only mobiles get a text. Then look the number up in your job management software to see if it's an existing customer or a new enquiry.\n\nThe actions:\n- Within a minute, send a short text: \"Sorry we missed you, it's [name] from [business]. What's happening with your aircon, and what suburb are you in? We'll call you back shortly.\"\n- Log an enquiry in your job software with the number and their reply.\n- If nobody has called back within 30 minutes, alert the office or the on-call tech.\n\nBuild it with n8n or Make, an SMS provider and your job software's API, once you've checked your phone system can send a missed-call alert.\n\nA missed call isn't permission to market to someone. Keep the text about their call with nothing promotional in it, and keep the number off your marketing list. ACMA warns that mostly factual messages can still breach the Spam Act when sales content creeps in. And send from a number people can reply to, since branded sender IDs generally can't take replies.\n\nThe text holds your place until someone can ring back.\n\nSources: BrightLocal, Consumer Search Behavior Survey 2026 (US); ACMA.",
+  "facebook": "Tuesday build for the busy season: a missed-call text-back. When a call to the business number goes unanswered, an automation texts the caller within a minute, asks what's happening with their aircon and which suburb, logs it in your job software and pings the office if nobody calls back in 30 minutes. Keep the text about their call with no sales content, because a missed call isn't marketing consent. Swipe for the full build.",
+  "instagram": "Missed calls can text back while you're on the roof.\n\nWhen a call goes unanswered, an automation checks it's a mobile, texts the caller asking what's wrong and which suburb, logs the enquiry in your job software, and alerts the office if nobody's called back within 30 minutes. Built with n8n or Make, an SMS provider and your job software's API.\n\nOne guardrail. Keep the text about their call with nothing promotional, as ACMA warns sales content can turn a factual message into spam.\n\n#airconditioning #hvacbusiness #automation #businessautomation #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.brightlocal.com/resources/9-essential-stats-convincing-smbs-invest-local-search/",
+   "https://acma.gov.au/telemarketing-and-e-marketing-common-issues-and-mistakes"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "google-ai-calls",
+  "pillar": "Getting Found",
+  "accent": "psych",
+  "theme": "dark",
+  "topic": "Google automated calls on behalf of customers (price/availability; US-only officially; Perth sighting mid-Nov 2026); Business Profile setting 'Bookings and inquiries from customers'; brief phones; price range ready",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Google's AI may start **ringing you for prices**.",
+    "sub": "Officially it's US-only. It was spotted in a Perth search in November. Here's what to prepare."
+   },
+   {
+    "type": "point",
+    "kicker": "Google · US now",
+    "title": "What it does",
+    "body": "Someone searching for a local service taps a button. Google's AI rings nearby businesses to **check price and availability**, then sends them the answers."
+   },
+   {
+    "type": "point",
+    "title": "Where it's available",
+    "body": "Google's help page says select regions, and lists US states. A Perth agency reported seeing the button in a local search in mid-November. **No Australian announcement yet.**",
+    "source": "Google Business Profile Help; Decode Digital, 17 Nov 2026"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Find the switch",
+    "body": "Business Profile, then More, Business Profile settings, Advanced settings. Under ‘Google automated calls and text messages’ look for **‘Bookings and inquiries from customers’**."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Brief whoever answers",
+    "body": "The call says it's automated, from Google, for a customer, and it's recorded. Agree what the office says when asked **what a split install costs**."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Have a price range ready",
+    "body": "A ‘from’ price for common jobs, plus what changes it, like access or pipe run length. **An answer it can pass on** does more than ‘we'd need to see it’."
+   },
+   {
+    "type": "close",
+    "title": "If an AI rings around for quotes, **have an answer ready**.",
+    "body": "Save this and show whoever answers your phones."
+   }
+  ],
+  "linkedin": "Google has a feature in the US where its AI phones local businesses on a customer's behalf. Someone searching for a service taps a button, Google's AI calls nearby businesses to check price and availability, and the answers come back within minutes.\n\nOfficially it isn't here. Google's Business Profile help page says the feature is available in select regions, and the list is US states. But a Perth agency, Decode Digital, reported seeing the button in a live local search in mid-November, for outdoor blinds. Google hasn't announced it for Australia, so treat that as an early sighting.\n\nIt's worth thinking through now because aircon is exactly the kind of service people ring around about, and price is the first thing they ask.\n\nThree things to sort before it reaches you.\n\nFind the switch. In your Business Profile go to More, then Business Profile settings, then Advanced settings. Under \"Google automated calls and text messages\" there's an option called \"Bookings and inquiries from customers\". You need a verified profile to change it. Leave it on and Google can call you for customers. Turn it off to opt out.\n\nBrief whoever answers. These calls say they're automated calls from Google on behalf of a customer, and Google says they're recorded.\n\nHave a price range ready. A \"from\" price for common jobs like a back-to-back split install, plus what changes it, such as access and pipe run length. An answer the AI can pass on will do more for you than \"we'd need to see it\".\n\nSources: Google Business Profile Help, automated calls on behalf of customers; Decode Digital (17 Nov 2026).",
+  "facebook": "Something to know about before summer gets busier. In the US, Google's AI now rings local businesses on a customer's behalf to ask about price and availability. It isn't officially in Australia yet, but a Perth agency reported spotting it in a local search last month. Have a standard answer ready for what common jobs cost, and check the \"Bookings and inquiries from customers\" setting in your Business Profile so you decide whether Google can call.",
+  "instagram": "Google's AI may start ringing you for prices.\n\nIn the US, Google's AI already calls local businesses for customers to check price and availability. It's officially US-only, but a Perth agency reported seeing it in a local search in November (Decode Digital). The setting that controls it sits in your Business Profile under Advanced settings, called \"Bookings and inquiries from customers\" (Google Help).\n\nSwipe for what to prepare, including the price answer your office should give.\n\n#airconditioning #hvacbusiness #localseo #aitools #tradiesofaustralia",
+  "sources": [
+   "https://support.google.com/business/answer/16190256",
+   "https://decodedigital.com.au/google-ai-calling-local-businesses-australia/"
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "r32-explainer-prompt",
+  "pillar": "Prompt Lab",
+  "accent": "systems",
+  "theme": "dark",
+  "topic": "Prompt: answer 'is my aircon gas being banned?' from a checked fact sheet (R32 GWP 675 vs R410A 2088; >750 GWP import bans Jul 2024/Jul 2025; existing equipment not affected; R32 A2L, licensed tech)",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "‘Is my aircon gas being banned?’ **A prompt for the answer.**",
+    "sub": "Turn your checked refrigerant facts into a plain-English reply for homeowners, without the AI guessing."
+   },
+   {
+    "type": "point",
+    "kicker": "Since 1 July 2024",
+    "title": "Why homeowners ask",
+    "body": "New small split systems using refrigerant with a global warming potential (GWP) above 750 can't be imported or made here. People hear ‘ban’ and worry. **Existing systems aren't affected.**",
+    "source": "National EPA; HFC phase-down fact sheet"
+   },
+   {
+    "type": "stat",
+    "big": "675",
+    "title": "R32's global warming potential. R410A's is 2,088. **About 75% lower.**",
+    "source": "Australian Refrigeration Council"
+   },
+   {
+    "type": "prompt",
+    "title": "The prompt",
+    "prompt": "You're replying for [business], an aircon company in [city]. A homeowner asked: [question]\n\nUse ONLY these facts:\n[paste your fact sheet]\n\nPlain Australian English, under 150 words. Never invent prices, model numbers or measurements. Don't call their system illegal or unsafe. If the facts don't cover it, say we'll check on site."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Write the fact sheet once",
+    "body": "Five or six checked lines: what changed and when, that existing systems aren't affected, the GWP numbers, that R32 is rated A2L and needs a licensed tech, and **where each fact came from**."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Why ‘only these facts’",
+    "body": "General AI tools can blend in overseas refrigerant rules or old dates. Pasting your checked facts **keeps the answer Australian** and current."
+   },
+   {
+    "type": "close",
+    "title": "Check the facts once. **Reuse the answer all summer.**",
+    "body": "Save this for the next ‘is my gas banned?’ call."
+   }
+  ],
+  "linkedin": "Homeowners keep asking aircon businesses whether their old aircon gas is being banned. It isn't, but the full answer takes a minute to explain.\n\nFrom 1 July 2024, small single-split systems using a refrigerant with a global warming potential (GWP, a measure of how much a gas adds to warming compared with carbon dioxide) above 750 can no longer be imported or made in Australia, and multi-head splits followed in July 2025. Existing equipment isn't affected. R410A has a GWP of 2,088. R32, common in new splits, is 675, about 75% lower.\n\nThat's a lot to get right on the phone. So write the facts down once, check them, and let whichever AI assistant you use turn them into a plain reply for each homeowner:\n\n\"You're replying for [business], an aircon company in [city]. A homeowner asked: [question]. Use ONLY these facts: [paste your fact sheet]. Plain Australian English, under 150 words. Never invent prices, model numbers or measurements. Don't call their system illegal or unsafe. If the facts don't cover it, say we'll check on site.\"\n\nThe fact sheet is the important part. Keep it to five or six checked lines, including that R32 is classed A2L (lower flammability) and needs a licensed technician, and note where each fact came from. General AI tools can blend in overseas rules or old dates. Telling it to use only your facts keeps the answer Australian.\n\nOne privacy note: leave the customer's name and address out of the question you paste in.\n\nSources: National EPA; HFC phase-down fact sheet (Australian Government); Australian Refrigeration Council.",
+  "facebook": "Thursday prompt. Homeowners keep asking if their aircon gas is being banned. Existing R410A systems aren't affected, but explaining the 2024 and 2025 import rules on the phone is fiddly. Write five or six checked facts once, then paste them into this prompt with the customer's question and you'll get a plain-English reply in seconds. The prompt is on slide 4, with the lines that stop the AI guessing.",
+  "instagram": "'Is my aircon gas being banned?' A prompt for the answer.\n\nExisting R410A systems aren't affected. Since July 2024, new small splits using refrigerants with a global warming potential (GWP) above 750 can't be imported or made in Australia. R32 has a GWP of 675, against 2,088 for R410A (ARC).\n\nWrite those facts down once, then paste them into the prompt on slide 4 with the homeowner's question. It tells the AI to use only your facts and never invent prices or model numbers.\n\n#airconditioning #hvacbusiness #aitools #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.nationalepa.gov.au/node/327",
+   "https://www.agriculture.gov.au/sites/default/files/documents/fs-hfc-quick-facts.pdf",
+   "https://arctick.org/information/r32/",
+   "https://hvacrnews.com.au/regulations/new-restrictions-for-multi-head-splits-and-vrf-systems/"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "billing-pain-point",
+  "pillar": "The Numbers",
+  "accent": "numbers",
+  "theme": "paper",
+  "topic": "ServiceTitan 2026 AU State of the Trades: 57% rank billing/AR #1 pain point (20% prior year); get paid before Christmas shutdown: invoice from the van, card links, auto reminders, Monday overdue report; ServiceM8 Auto-Invoice",
+  "slides": [
+   {
+    "type": "stat",
+    "big": "57%",
+    "title": "of Australian trade businesses rank **billing and getting paid** as their number one pain point.",
+    "body": "A year earlier it was 20%.",
+    "source": "ServiceTitan, 2026 Australian State of the Trades report"
+   }
+  ],
+  "linkedin": "ServiceTitan's 2026 Australian State of the Trades report found 57% of trade business leaders now rank billing and accounts receivable as their number one pain point. A year earlier it was 20%.\n\nWith most aircon businesses about to slow down for Christmas, next week is the last good chance to get paid for December's work before customers and their bookkeepers go quiet too.\n\nA few things that help, most of which your software can already do.\n\nInvoice from the van. Send the invoice from your job management app when the job's marked complete, while the customer is still enjoying a cool house.\n\nPut a card payment link on every invoice, so paying takes a tap instead of a bank transfer.\n\nTurn on automatic overdue reminders if your accounting or job software has them, so nobody has to make awkward calls on 23 December.\n\nOn Monday morning, pull your overdue invoices report and sort it by amount. Our rule of thumb is that ten minutes on the biggest five is worth more than an hour on the rest.\n\nThis is also one of the more sensible places for AI. ServiceM8's Auto-Invoice, for example, drafts an invoice from a completed job, which helps most in a week where nobody wants to do paperwork.\n\nSource: ServiceTitan, 2026 Australian State of the Trades report; ServiceM8 product pages.",
+  "facebook": "Friday number: 57% of Australian trade businesses now say billing and getting paid is their biggest headache, up from 20% a year earlier (ServiceTitan 2026). Next week is the last real chance to get December's invoices paid before everyone shuts down. Invoice from the van when the job's done, put a card payment link on every invoice, and spend ten minutes on Monday chasing your five biggest overdue ones.",
+  "instagram": "57% of Australian trade businesses rank billing and getting paid as their number one pain point. A year earlier it was 20% (ServiceTitan, 2026 Australian State of the Trades report).\n\nBefore the Christmas shutdown, invoice from the van when the job's marked complete, add a card payment link to every invoice, switch on automatic overdue reminders, and spend ten minutes on Monday on your five biggest overdue invoices.\n\nSave this for Monday morning.\n\n#hvacbusiness #airconditioning #smallbusinessaustralia #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.servicetitan.com/podcasts/australian-state-of-the-trades-report-interview",
+   "https://www.servicem8.com/articles/field-service-management-with-ai"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "sms-sender-id-unverified",
+  "pillar": "Tech Risk",
+  "accent": "risk",
+  "theme": "dark",
+  "topic": "SMS Sender ID Register (since 1 Jul 2026): unregistered branded sender IDs show 'Unverified'; test, register via provider or send from a number; holiday-hours texts vs marketing under Spam Act",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Holiday texts going out? They might arrive as **‘Unverified’**.",
+    "sub": "Since 1 July, texts from an unregistered business name look different. Check before your Christmas hours go out."
+   },
+   {
+    "type": "point",
+    "kicker": "1 July 2026 · ACMA",
+    "title": "What changed",
+    "body": "If your texts show a business name instead of a phone number (a ‘sender ID’), that name must be on the **SMS Sender ID Register**. If it isn't, phones show ‘Unverified’."
+   },
+   {
+    "type": "point",
+    "title": "Why it matters",
+    "body": "Unverified texts get grouped with other unregistered senders, **including possible scams**. ACMA warns customers may ignore or delete them."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Test it",
+    "body": "Send a text from your job software or SMS tool to your own phone. Does it show **your name or ‘Unverified’**?"
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Register through your provider",
+    "body": "Registration goes through your telco or message provider. Ask whoever sends your texts **whether your name is registered**."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Or send from a number",
+    "body": "The register covers branded names. Texts from a number also let customers **reply**, which a branded sender ID generally doesn't."
+   },
+   {
+    "type": "point",
+    "title": "The Spam Act still applies",
+    "body": "Holiday hours are factual. Add ‘book your January service’ and it's marketing, which needs **consent and an unsubscribe**.",
+    "source": "ACMA"
+   },
+   {
+    "type": "close",
+    "title": "Your name is why people open the text. **Make sure it shows.**",
+    "body": "Save this and check before the holiday texts go out."
+   }
+  ],
+  "linkedin": "If your business sends texts that show your business name at the top instead of a phone number, check them before the Christmas hours and January booking texts go out.\n\nSince 1 July 2026, branded sender IDs (the name shown at the top of a text) need to be on the ACMA's SMS Sender ID Register. Messages from an unregistered name show the word \"Unverified\" instead, and get grouped with other unregistered senders, including potential scams. ACMA's own warning is that customers may ignore or delete them.\n\nPlenty of aircon businesses send branded texts without thinking about it, from appointment reminders to \"tech on the way\" messages sent by their job software or an SMS platform.\n\nWhat to do this weekend:\n1. Send a test text from your job software or SMS tool to your own phone, and check whether it shows your name or \"Unverified\".\n2. If it's unverified, contact your telco or message provider. Registration goes through them.\n3. Or send from a number instead of a name. ACMA notes people generally can't reply to a branded sender ID, and for customer messages a reply is often what you want.\n\nOne more check while you're there. A text that only gives your holiday hours is factual. Add \"book your January service now\" and it becomes marketing, which needs consent and a working unsubscribe under the Spam Act. ACMA warns that mostly factual messages can still breach the rules when sales content creeps in.\n\nSources: ACMA, small businesses urged to act before SMS changes on 1 July; ACMA, telemarketing and e-marketing common issues; ACMA, avoid sending spam.",
+  "facebook": "Weekend check before the holiday texts go out. Since 1 July, texts that show a business name instead of a phone number need that name registered on the ACMA's SMS Sender ID Register. If it isn't, customers see \"Unverified\" and may ignore it. Send a test from your job software to your own phone. If it says Unverified, ask your SMS provider to register it. And keep holiday-hours texts free of sales lines unless people have opted in.",
+  "instagram": "Holiday texts going out? They might arrive as 'Unverified'.\n\nSince 1 July 2026, texts showing a business name instead of a number need that name on the SMS Sender ID Register. Unregistered names display 'Unverified' and get grouped with other unregistered senders, including possible scams (ACMA).\n\nSend a test to your own phone this weekend. If it says Unverified, ask your telco or SMS provider to register it. And keep holiday-hours texts factual, because sales content needs consent under the Spam Act.\n\n#airconditioning #hvacbusiness #cybersecurity #smallbusinessaustralia #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.acma.gov.au/articles/2026-05/small-businesses-and-community-groups-urged-act-sms-changes-1-july",
+   "https://acma.gov.au/telemarketing-and-e-marketing-common-issues-and-mistakes",
+   "https://www.acma.gov.au/avoid-sending-spam"
+  ]
+ }
+]
