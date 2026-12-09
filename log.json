@@ -241,7 +241,7 @@
    "pillar": "AI Brief",
    "topic": "Simpro Group JustDo AI operations agent (Simpro, AroFlo, BigChange Lightning plans; reported 12 Nov 2026): drafts jobs from emails, quotes from email/PDF, POs, job card checks; previews and approvals; credits",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-11",
@@ -249,7 +249,7 @@
    "pillar": "The Numbers",
    "topic": "BrightLocal Consumer Search Behavior 2026 (US): 28% decide in under 5 minutes, 72% look at 3 or fewer businesses; complete info 32%, clear pricing 29%; three checks before summer",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-12",
@@ -257,7 +257,7 @@
    "pillar": "Tech Risk",
    "topic": "AI voice-clone scam calls impersonating the owner or a supplier; ASD ACTR 2025-26 small business average cybercrime cost $55,400; four habits: call back, second approver, code word, tell customers",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-13",
@@ -265,7 +265,7 @@
    "pillar": "Hot Take",
    "topic": "Hot take: best AI prep is a photo of the compliance plate on every job (model, serial, refrigerant, install date); agents work from job history; counterpoint: December admin load",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-14",
@@ -273,7 +273,7 @@
    "pillar": "AI Brief",
    "topic": "Privacy Act APP 1 automated decision-making transparency (commenced 10 Dec 2026): who it applies to ($3M small business exemption), what to disclose, examples (recruitment screening, pricing), steps",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-15",
@@ -281,7 +281,7 @@
    "pillar": "Automation Teardown",
    "topic": "Missed-call text-back automation: webhook trigger, mobile filter, job software lookup, factual text, log enquiry, 30-min escalation; Spam Act guardrail (no promo content, missed call is not consent), reply-able number",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-16",
@@ -289,7 +289,7 @@
    "pillar": "Getting Found",
    "topic": "Google automated calls on behalf of customers (price/availability; US-only officially; Perth sighting mid-Nov 2026); Business Profile setting 'Bookings and inquiries from customers'; brief phones; price range ready",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-17",
@@ -297,7 +297,7 @@
    "pillar": "Prompt Lab",
    "topic": "Prompt: answer 'is my aircon gas being banned?' from a checked fact sheet (R32 GWP 675 vs R410A 2088; >750 GWP import bans Jul 2024/Jul 2025; existing equipment not affected; R32 A2L, licensed tech)",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-18",
@@ -305,7 +305,7 @@
    "pillar": "The Numbers",
    "topic": "ServiceTitan 2026 AU State of the Trades: 57% rank billing/AR #1 pain point (20% prior year); get paid before Christmas shutdown: invoice from the van, card links, auto reminders, Monday overdue report; ServiceM8 Auto-Invoice",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-19",
@@ -313,7 +313,7 @@
    "pillar": "Tech Risk",
    "topic": "SMS Sender ID Register (since 1 Jul 2026): unregistered branded sender IDs show 'Unverified'; test, register via provider or send from a number; holiday-hours texts vs marketing under Spam Act",
    "batch": "batches/2026-12-10.json",
-   "status": "rendered"
+   "status": "scheduled"
   }
  ]
 }
