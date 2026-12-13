@@ -365,7 +365,7 @@
    "pillar": "Hot Take",
    "topic": "Hot take: over the Christmas break, tech that talks to customers should only promise what you can deliver (block shutdown dates in online booking, factual auto-replies, AI replies draft-only); counterpoint: looking closed in a heatwave loses jobs, so if on call say so; BOM summer outlook",
    "batch": "batches/2026-12-20.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-21",
@@ -373,7 +373,7 @@
    "pillar": "AI Brief",
    "topic": "Meta Muse for Small Business launched in Australia 10 Dec 2026: connects Facebook Page, Instagram and ad accounts via Business Manager plus connectors (Xero etc.); comment triage with draft replies, content plans, ad insights; approval before it publishes, sends or spends; free to start; availability varies; data caveat before connecting Xero; start with comments only",
    "batch": "batches/2026-12-20.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-22",
@@ -381,7 +381,7 @@
    "pillar": "Automation Teardown",
    "topic": "Quote follow-up automation: weekday 8am scheduled pull of quotes still 'sent', consent flag, 2 and 5 business days, skip shutdown dates, stop on any reply/accept/decline, factual message with opt-out, call task for bigger quotes, log; guardrail: express consent at quote request (ACMA SpinTel $653,400 penalty Nov 2026, past relationship not consent)",
    "batch": "batches/2026-12-20.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-23",
@@ -389,7 +389,7 @@
    "pillar": "Getting Found",
    "topic": "Apple Maps / Apple Business (replaced Business Connect 14 Apr 2026, free): Siri and Maps show Apple place card; iOS ~63% of AU mobile web (StatCounter Sep 2026); claim and verify, match details, temporary hours for Christmas (only open times), location insights; catches: storefront knock-backs reported, Maps ads US/Canada only",
    "batch": "batches/2026-12-20.json",
-   "status": "rendered"
+   "status": "scheduled"
   }
  ]
 }
