@@ -165,18 +165,62 @@
    "fact": "ARC: R32 GWP 675 vs R410A 2088 (about 75% lower); AS/NZS ISO 817 classes R32 A2L lower flammability; refrigerant handling licence required; not a drop-in replacement for R410A",
    "source": "https://arctick.org/information/r32/",
    "checked": "2026-12-09"
+  },
+  {
+   "fact": "Meta Muse for Small Business launched in Australia 10 Dec 2026 (consumer Muse app AU 17 Nov 2026): connects Instagram professional accounts, Facebook Pages and Meta ad accounts in one step via Meta Business Manager; new connectors Xero, Adobe, Hootsuite, HubSpot, Gusto, Zendesk (plus Shopify, Canva); examples: surfaces comments worth answering and drafts replies for approval, drafts Facebook content plan, explains engagement, shows ad performance and where to focus budget; you choose which accounts/info to share; asks approval before it publishes, sends or spends; free to get started; feature and connector availability varies by market and account; keeps working after app closes",
+   "source": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/ ; https://ppc.land/metas-muse-for-small-business-reaches-australia-with-6-new-connectors/",
+   "checked": "2026-12-13",
+   "expires": "2027-01-13"
+  },
+  {
+   "fact": "SmartCompany (10/11 Dec 2026) on Muse for Small Business: Meta says linked business tool data stored in secure cloud away from the AI model's view; passwords and payment details hidden from agent; Sentinel agent checks disclosures; E2E encrypted version due 2027 (all Meta claims, not independently verified); paid Power plan $31/month and Max $149/month for heavy users, free to start",
+   "source": "https://www.smartcompany.com.au/artificial-intelligence/meta-expands-muse-ai-agent-to-australian-small-businesses/",
+   "checked": "2026-12-13",
+   "expires": "2027-01-13"
+  },
+  {
+   "fact": "ACMA MR 35/2026 (Nov 2026): SpinTel paid $653,400 penalty for 32,000+ marketing emails without consent to former customers (some left up to 13 years earlier), Jul-Sep 2025; argued inferred consent from previous relationship, ACMA disagreed; 5 messages sent >5 business days after unsubscribe; 3-year court-enforceable undertaking. ACMA: previous business relationship does not automatically provide consent; generally encourages express consent",
+   "source": "https://www.acma.gov.au/articles/2026-11/spintel-pays-653k-penalty-spamming-former-customers",
+   "checked": "2026-12-13"
+  },
+  {
+   "fact": "ACMA Avoid sending spam: express consent is best practice; inferred consent usually needs a provable, ongoing relationship (e.g. account or membership) and does not cover messages after someone has just bought something; unsubscribe must be honoured within 5 working days and work for 30 days after sending; can't send an electronic message to ask for consent",
+   "source": "https://www.acma.gov.au/avoid-sending-spam",
+   "checked": "2026-12-13"
+  },
+  {
+   "fact": "Apple Business replaced Apple Business Connect (plus Essentials and Manager) from 14 Apr 2026, free, 200+ countries and regions (some features select countries); place cards with photos, hours, location details across Maps, Safari, Spotlight; showcases and custom actions; location insights (searches, views, taps); must claim location first. Maps ads US and Canada only (from summer 2026)",
+   "source": "https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/ ; https://ecommercenews.com.au/story/apple-launches-business-platform-as-maps-ads-near-rollout",
+   "checked": "2026-12-13"
+  },
+  {
+   "fact": "Apple Business user guide (location attributes): place card appears in Apple Maps, Siri, Calendar and Messages; address should be the one officially listed on your website; coordinates on the building; temporary hours cover holidays and closures and only record times you're open",
+   "source": "https://support.apple.com/en-gu/guide/business/abcbdc543423/web",
+   "checked": "2026-12-13"
+  },
+  {
+   "fact": "Apple Community thread (Apr 2025): Apple Business Connect rejection quoted 'Maps only accepts businesses with a retail storefront or commercial location' for a residential service business (anecdotal, pre-Apple Business)",
+   "source": "https://origin-discussions2-us-dr-prz.apple.com/thread/256036444",
+   "checked": "2026-12-13"
+  },
+  {
+   "fact": "StatCounter mobile OS share Australia, September 2026: iOS 62.59%, Android 37.4% (share of mobile web page views)",
+   "source": "https://gs.statcounter.com/os-market-share/mobile/australia",
+   "checked": "2026-12-13"
   }
  ],
  "topic_ideas_not_yet_used": [
   "Yelp data and Request a Quote inside ChatGPT (US now, watch for AU)",
-  "Quote follow-up sequence automation (day 2 / day 5) with reply detection",
   "Service-due reminders from install dates in job software",
   "Prompt: reply to a 1-star review without making it worse",
   "Your job software already knows your busiest hours: pulling a report",
   "Wi-Fi aircon units and remote diagnostics: what homeowners will ask",
   "Google Business Profile AI-powered messaging (pilot, RCS; check AU availability before using)",
   "Meta AI business agent in WhatsApp Business: what it can answer for a trade business (check AU availability and date)",
-  "Quote follow-up sequence for summer install quotes (day 2 / day 5, stop on reply)"
+  "ChatGPT Business Hub opened to more businesses incl. service-area (SERoundtable, ~11 Dec 2026): new verification methods (DNS TXT, meta tag, file, Cloudflare); custom date insights. Follow-up to 3 Dec post, use after 28 Jan 2027",
+  "ChatGPT may credit ratings to Yelp/Tripadvisor rather than Google (SEJ, Dec 2026): check your Yelp listing (OpenAI vendor cap permitting)",
+  "Xero JAX: payment follow-ups that switch to SMS, bill protection flagging bank detail changes (IT Brief, 9 Jul 2026; confirm AU availability)",
+  "orkkid study: 151 top-rated Aussie tradies tested for AI visibility, 84% invisible (verify method before using)"
  ],
  "posts": [
   {
@@ -314,6 +358,38 @@
    "topic": "SMS Sender ID Register (since 1 Jul 2026): unregistered branded sender IDs show 'Unverified'; test, register via provider or send from a number; holiday-hours texts vs marketing under Spam Act",
    "batch": "batches/2026-12-10.json",
    "status": "scheduled"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "holiday-tech-promises",
+   "pillar": "Hot Take",
+   "topic": "Hot take: over the Christmas break, tech that talks to customers should only promise what you can deliver (block shutdown dates in online booking, factual auto-replies, AI replies draft-only); counterpoint: looking closed in a heatwave loses jobs, so if on call say so; BOM summer outlook",
+   "batch": "batches/2026-12-20.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "meta-muse-small-business",
+   "pillar": "AI Brief",
+   "topic": "Meta Muse for Small Business launched in Australia 10 Dec 2026: connects Facebook Page, Instagram and ad accounts via Business Manager plus connectors (Xero etc.); comment triage with draft replies, content plans, ad insights; approval before it publishes, sends or spends; free to start; availability varies; data caveat before connecting Xero; start with comments only",
+   "batch": "batches/2026-12-20.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "quote-follow-up",
+   "pillar": "Automation Teardown",
+   "topic": "Quote follow-up automation: weekday 8am scheduled pull of quotes still 'sent', consent flag, 2 and 5 business days, skip shutdown dates, stop on any reply/accept/decline, factual message with opt-out, call task for bigger quotes, log; guardrail: express consent at quote request (ACMA SpinTel $653,400 penalty Nov 2026, past relationship not consent)",
+   "batch": "batches/2026-12-20.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "apple-maps-listing",
+   "pillar": "Getting Found",
+   "topic": "Apple Maps / Apple Business (replaced Business Connect 14 Apr 2026, free): Siri and Maps show Apple place card; iOS ~63% of AU mobile web (StatCounter Sep 2026); claim and verify, match details, temporary hours for Christmas (only open times), location insights; catches: storefront knock-backs reported, Maps ads US/Canada only",
+   "batch": "batches/2026-12-20.json",
+   "status": "rendered"
   }
  ]
 }

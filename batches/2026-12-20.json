@@ -1,0 +1,238 @@
+[
+ {
+  "date": "2026-12-20",
+  "slug": "holiday-tech-promises",
+  "pillar": "Hot Take",
+  "accent": "team",
+  "theme": "paper",
+  "topic": "Hot take: over the Christmas break, tech that talks to customers should only promise what you can deliver (block shutdown dates in online booking, factual auto-replies, AI replies draft-only); counterpoint: looking closed in a heatwave loses jobs, so if on call say so; BOM summer outlook",
+  "slides": [
+   {
+    "type": "statement",
+    "title": "Over Christmas, your tech should **only promise what you can deliver**.",
+    "body": "Block shutdown dates in online booking. Keep auto-replies to facts. Set any AI that replies to customers to draft-only until you're back."
+   }
+  ],
+  "linkedin": "Our hot take for this Sunday is that over the Christmas break, anything that talks to customers while you're away should only promise what you can actually deliver.\n\nThe Bureau of Meteorology's summer outlook says above-average temperatures are very likely across almost all of Australia. Somebody's split system will die on 28 December, and they'll take the first yes they get.\n\nThat yes might come from your tech instead of you. An online booking page that still offers 9am on the 29th while the vans are parked. A chat tool on your website that tells someone a tech can come tomorrow. Either one turns a stressed homeowner into an angry one on a stinking hot day.\n\nThree checks before you knock off:\n1. Block your shutdown dates in every tool that takes bookings, including your job software's online booking and any booking link on your website or socials.\n2. Rewrite your auto-replies on email, SMS, voicemail and social messaging so they state facts: when you're back and who to call for a breakdown.\n3. Set any AI tool that replies to customers to draft-only, or switch it off, until someone is checking it.\n\nThe strongest counterpoint is that a business that looks shut in a heatwave hands the job to a competitor. That's fair. If you're running on-call over the break, say so clearly and take the bookings. What matters is that every message matches what will actually happen.\n\nSource: Bureau of Meteorology, climate outlook (26 Nov 2026).",
+  "facebook": "Sunday opinion before the break. If your online booking page or auto-replies keep running while the vans are parked, make sure they only promise what you can deliver. Block your shutdown dates in every booking tool, keep auto-replies to the facts (when you're back and who to call for a breakdown), and set any AI that replies to customers to draft-only until someone's checking it. If you're on call over Christmas, say so clearly and take the bookings.",
+  "instagram": "Over Christmas, your tech should only promise what you can deliver.\n\nIn a heatwave, a homeowner with a dead split will take the first yes they get. Make sure that yes doesn't come from an online booking page offering a time nobody's working, or a chat tool promising a tech tomorrow.\n\nBefore you knock off, block shutdown dates in every booking tool, keep auto-replies to facts like when you're back and who to call for a breakdown, and set any AI that replies to customers to draft-only. If you're on call over the break, say so clearly.\n\n#airconditioning #hvacbusiness #tradietech #aitools #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://www.bom.gov.au/climate/ahead/outlooks/index.shtml"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "meta-muse-small-business",
+  "pillar": "AI Brief",
+  "accent": "ice",
+  "theme": "dark",
+  "topic": "Meta Muse for Small Business launched in Australia 10 Dec 2026: connects Facebook Page, Instagram and ad accounts via Business Manager plus connectors (Xero etc.); comment triage with draft replies, content plans, ad insights; approval before it publishes, sends or spends; free to start; availability varies; data caveat before connecting Xero; start with comments only",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Meta's AI agent for small business **is now in Australia**.",
+    "sub": "Muse for Small Business launched here on 10 December. What it does with your Facebook and Instagram, and how to test it safely."
+   },
+   {
+    "type": "point",
+    "kicker": "10 Dec 2026 · Meta",
+    "title": "What launched",
+    "body": "An AI agent that connects to your **Facebook Page and Instagram**, plus tools like Xero. It keeps working after you close the app, and you review what it did when you're back."
+   },
+   {
+    "type": "point",
+    "title": "What it can do",
+    "body": "Find the comments worth answering and **draft replies for your approval**. Draft next week's Facebook posts in your voice. Show which ads are working and where to focus budget."
+   },
+   {
+    "type": "point",
+    "title": "Where it fits an aircon business",
+    "body": "In a heatwave, a question like ‘do you service ducted in Redcliffe?’ can sit under a post for days. A daily list of **comments worth answering** is the obvious first job."
+   },
+   {
+    "type": "point",
+    "title": "The guardrails",
+    "body": "You choose which accounts it can see. It asks for **your approval before it acts**, including before spending money. It's free to start, and features vary by account."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Start with comments only",
+    "body": "Connect your Page and Instagram first. Run the daily comment check for a week and **read every draft** before anything goes out."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Think before you connect Xero",
+    "body": "That brings invoices and customer details into scope. Meta says linked data is kept **away from the AI model's view**. Read the settings, then decide.",
+    "source": "Meta's description, reported by SmartCompany, 11 Dec 2026"
+   },
+   {
+    "type": "close",
+    "title": "Let it draft. **You decide what gets sent.**",
+    "body": "Save this for the first quiet morning in January."
+   }
+  ],
+  "linkedin": "Meta's AI agent for small business arrived in Australia on 10 December. It's called Muse for Small Business, and it's built around the Facebook and Instagram accounts many aircon businesses already use for marketing.\n\nYou connect those in one step through Meta Business Manager, and you can add other tools such as Xero from its connectors list. Then you give it a task. It keeps working after you close the app, and you review what it's done when you come back.\n\nMeta's examples are mostly marketing admin. Surface the comments worth answering and draft replies for your approval. Draft next week's Facebook posts in your voice. Show which ads are performing and where to focus budget.\n\nFor an aircon business the comment job is the obvious one to try first. In a heatwave, a question like \"do you service ducted systems in Redcliffe?\" can sit unanswered under a post for days.\n\nThe guardrails look sensible. You choose which accounts and information it can see, and Meta says it asks for your approval before it acts on your behalf, including before spending money. It's free to get started, and Meta says features vary by market and account.\n\nThe catch is data. Connecting Xero brings invoices and customer details into scope. Meta says data from linked tools is kept away from the AI model's view, but that's Meta's own description.\n\nWe'd start with your Page and Instagram only, run the comment check for a week, read every draft, and decide on Xero later.\n\nSources: Meta, Muse for Small Business launches in Australia (10 Dec 2026); SmartCompany (11 Dec 2026).",
+  "facebook": "Monday tech news. Meta's AI agent for small business, Muse, launched in Australia on 10 December. Connect your Facebook Page and Instagram and it can find the comments worth answering, draft replies for your approval and show which ads are working. It's free to start and asks before it acts. If you try it over the break, start with comments only and read every draft before anything goes out. Swipe for what it does and the data question to think about first.",
+  "instagram": "Meta's AI agent for small business is now in Australia.\n\nMuse for Small Business launched here on 10 December (Meta). Connect your Facebook Page and Instagram and it can surface the comments worth answering, draft replies for your approval and show which ads are working. It asks for approval before it acts and is free to start.\n\nStart with comments only, read every draft, and think carefully before connecting Xero or anything else that holds customer details.\n\nSwipe for the guardrails and a safe way to test it.\n\n#airconditioning #hvacbusiness #aitools #tradietech #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "https://www.smartcompany.com.au/artificial-intelligence/meta-expands-muse-ai-agent-to-australian-small-businesses/"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "quote-follow-up",
+  "pillar": "Automation Teardown",
+  "accent": "heat",
+  "theme": "dark",
+  "topic": "Quote follow-up automation: weekday 8am scheduled pull of quotes still 'sent', consent flag, 2 and 5 business days, skip shutdown dates, stop on any reply/accept/decline, factual message with opt-out, call task for bigger quotes, log; guardrail: express consent at quote request (ACMA SpinTel $653,400 penalty Nov 2026, past relationship not consent)",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Quiet summer quotes can **follow themselves up**.",
+    "sub": "A two-message quote follow-up for aircon businesses, step by step, with the consent rule that keeps it legal."
+   },
+   {
+    "type": "point",
+    "title": "Why it's worth building",
+    "body": "A homeowner with a few install quotes on the bench often has one question they haven't asked. A short, polite follow-up **gives them a reason to reply**."
+   },
+   {
+    "type": "flow",
+    "title": "The trigger",
+    "steps": [
+     {
+      "label": "Daily",
+      "text": "Every weekday at 8am, pull quotes still marked **sent** from your job software"
+     },
+     {
+      "label": "Consent",
+      "text": "Skip any customer without a yes to follow-ups recorded on the job"
+     },
+     {
+      "label": "Timing",
+      "text": "Message one at 2 business days, message two at 5. Skip your shutdown dates"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "The actions",
+    "steps": [
+     {
+      "label": "Check",
+      "text": "If there's been a reply, call, acceptance or decline, **stop here**"
+     },
+     {
+      "label": "Send",
+      "text": "A short text about that quote only, with your name and an opt-out"
+     },
+     {
+      "label": "Hand off",
+      "text": "After message two, a call task for quotes over a value you set"
+     },
+     {
+      "label": "Log",
+      "text": "Record every message on the job"
+     }
+    ]
+   },
+   {
+    "type": "prompt",
+    "title": "The message",
+    "prompt": "Hi [first name], it's [name] from [business]. Just checking the quote for your [system] in [suburb] came through. Happy to answer any questions about it.\n\nReply STOP if you'd rather we didn't follow up."
+   },
+   {
+    "type": "point",
+    "title": "The tools",
+    "body": "n8n or Make, your job software's API and an SMS provider. Send from a number people can reply to. **Check for built-in quote reminders first.**"
+   },
+   {
+    "type": "point",
+    "title": "The guardrail",
+    "body": "When they ask for the quote, ask if it's OK to follow up by text, and **record the yes**. In November SpinTel paid a $653,400 penalty after claiming a past customer relationship was consent.",
+    "source": "ACMA, Nov 2026"
+   },
+   {
+    "type": "close",
+    "title": "Two polite messages, **then a person picks up the phone**.",
+    "body": "Save this and build it before the January quotes pile up."
+   }
+  ],
+  "linkedin": "Plenty of summer install quotes go out and then nothing happens. The homeowner has a few quotes on the bench and one question they haven't asked. Here's the follow-up we'd build so January's quotes don't go quiet.\n\nThe trigger: every weekday at 8am, a scheduled workflow pulls quotes still marked \"sent\" from your job software. It skips your shutdown dates and any customer without a yes to follow-ups recorded on the job.\n\nThe logic: message one at two business days, message two at five. Before sending either, it checks the job for any reply, call, acceptance or decline since the quote went out, and stops if it finds one.\n\nThe actions:\n- Send a short text about that quote only: \"Hi [first name], it's [name] from [business]. Just checking the quote for your [system] in [suburb] came through. Happy to answer any questions about it. Reply STOP if you'd rather we didn't follow up.\"\n- After message two, create a call task on quotes above a value you set.\n- Log every message on the job.\n\nBuild it in n8n or Make with your job software's API and an SMS provider, sending from a number people can reply to. First check whether your software already has quote reminders.\n\nThe guardrail is consent. When someone asks for a quote, ask if it's OK to follow up by text and record the yes. In November the ACMA announced SpinTel had paid a $653,400 penalty for marketing to former customers after arguing the past relationship gave it consent. The ACMA disagreed.\n\nTwo polite messages, then a person picks up the phone.\n\nSources: ACMA, SpinTel penalty (Nov 2026) and Avoid sending spam.",
+  "facebook": "Tuesday build to have ready for January: an automatic quote follow-up. Each weekday morning it finds quotes still marked sent, texts the customer at two business days and again at five, and stops the moment they reply, accept or decline. After that, the office gets a task to call on the bigger quotes. Only send it to customers who said yes to follow-ups when they asked for the quote, because the ACMA has made clear a past relationship isn't automatic consent. Swipe for the build.",
+  "instagram": "Quiet summer quotes can follow themselves up.\n\nEvery weekday morning, a workflow pulls quotes still marked sent from your job software. At two business days it sends a short text about that quote, at five it sends one more, and it stops the moment the customer replies, accepts or declines. Bigger quotes then become a call task for the office.\n\nOne guardrail. Only follow up with customers who said yes when they asked for the quote, and include an opt-out. The ACMA has made clear a past customer relationship isn't automatic consent.\n\n#airconditioning #hvacbusiness #automation #businessautomation #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.acma.gov.au/articles/2026-11/spintel-pays-653k-penalty-spamming-former-customers",
+   "https://www.acma.gov.au/avoid-sending-spam"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "apple-maps-listing",
+  "pillar": "Getting Found",
+  "accent": "psych",
+  "theme": "dark",
+  "topic": "Apple Maps / Apple Business (replaced Business Connect 14 Apr 2026, free): Siri and Maps show Apple place card; iOS ~63% of AU mobile web (StatCounter Sep 2026); claim and verify, match details, temporary hours for Christmas (only open times), location insights; catches: storefront knock-backs reported, Maps ads US/Canada only",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "iPhone owners asking Siri for aircon repair **see Apple Maps**.",
+    "sub": "If you've only ever managed your Google listing, here's how to check your Apple one before the break."
+   },
+   {
+    "type": "stat",
+    "big": "63%",
+    "title": "of mobile web browsing in Australia happens on **iPhones**.",
+    "body": "On those phones, Siri and the Maps app show Apple's place card for your business.",
+    "source": "StatCounter, September 2026; Apple Business user guide"
+   },
+   {
+    "type": "point",
+    "kicker": "14 Apr 2026 · Apple",
+    "title": "What changed",
+    "body": "Apple Business Connect became **Apple Business**, a free platform at business.apple.com. It's where you claim and manage how you show up in Maps, Siri and other Apple apps."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Claim and verify",
+    "body": "Find your business in Apple Business and claim it. Verification takes a few steps, so **don't leave it until a heatwave**."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Match your details",
+    "body": "Name, phone, hours and website should match your Google profile and your site. Apple asks for **the address on your website**, with the pin on the building."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Add your Christmas hours",
+    "body": "Use temporary hours for the break. Apple only records the times you're open, so **enter your working days** and leave the closed days out."
+   },
+   {
+    "type": "point",
+    "title": "Two catches",
+    "body": "Some service businesses without a shopfront have reported Apple **rejecting their listing**. And Maps ads are US and Canada only so far, with nothing announced here.",
+    "source": "Apple Community; Apple Newsroom, 24 Mar 2026"
+   },
+   {
+    "type": "close",
+    "title": "Ask Siri for aircon repair near you **and see who comes up**.",
+    "body": "Save this for your first quiet morning."
+   }
+  ],
+  "linkedin": "If you've put time into your Google Business Profile but never looked at Apple Maps, this one's worth five minutes before Christmas.\n\nStatCounter puts iPhones at about 63% of mobile web browsing in Australia (September 2026). When an iPhone owner asks Siri for aircon repair nearby, or searches in the built-in Maps app, they see Apple's place card for your business.\n\nIn April, Apple replaced Apple Business Connect with Apple Business, a free platform at business.apple.com where you claim and manage that listing.\n\nFour things to do before the break, or on your first quiet morning after it.\n\nClaim and verify your location. Verification takes a few steps, so don't leave it until the phones are running hot.\n\nMatch your details to your website and Google profile, including name, phone, hours and website. Apple asks for the address listed on your website, with the map pin on the building itself.\n\nAdd temporary hours for Christmas and New Year. Apple's guide says temporary hours only record the times you're open, so enter the days you're working and leave the closed days out.\n\nCheck location insights now and then to see how people find your listing on Maps.\n\nThere are two catches. Some service businesses without a shopfront have reported Apple rejecting their listing, so home-based operators may hit a wall. And Apple's new Maps ads are US and Canada only so far, with nothing announced for Australia.\n\nSources: StatCounter, mobile OS market share Australia; Apple Newsroom, Introducing Apple Business (24 Mar 2026); Apple Business user guide.",
+  "facebook": "Quick one for Wednesday. If you've only ever set up your Google listing, check Apple Maps too. About 63% of mobile web browsing in Australia happens on iPhones (StatCounter), and when those people ask Siri for aircon repair, they see your Apple place card. It's free to claim through Apple Business. While you're there, add temporary hours for Christmas so Siri shows the days you're actually working. Swipe for the steps and two catches.",
+  "instagram": "iPhone owners asking Siri for aircon repair see Apple Maps.\n\nAbout 63% of mobile web browsing in Australia happens on iPhones (StatCounter, Sep 2026). Siri and the Maps app show your Apple place card, which you claim and manage for free through Apple Business (Apple).\n\nClaim and verify it, match your details to your website and Google profile, and add temporary hours for the break so Siri shows the days you're working. Home-based businesses may find Apple wants a shopfront.\n\nSwipe for the steps.\n\n#airconditioning #hvacbusiness #localseo #smallbusinessaustralia #tradiesofaustralia #tradietech",
+  "sources": [
+   "https://gs.statcounter.com/os-market-share/mobile/australia",
+   "https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/",
+   "https://support.apple.com/en-gu/guide/business/abcbdc543423/web",
+   "https://origin-discussions2-us-dr-prz.apple.com/thread/256036444"
+  ]
+ }
+]
