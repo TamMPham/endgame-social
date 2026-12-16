@@ -444,7 +444,7 @@
    "pillar": "Prompt Lab",
    "topic": "Prompt: reply to a 1-star review over the Christmas break without making it worse (paste only the public review, under 80 words, own mistakes, invite a call, never add details from records, never invent refunds or promises); BrightLocal 89% expect owner responses (US); OAIC 2024 Noonan Real Estate determination (review reply disclosed tenant's name, occupation, finances); call first, don't ask for takedown",
    "batch": "batches/2026-12-24.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-25",
@@ -452,7 +452,7 @@
    "pillar": "The Numbers",
    "topic": "National AI Centre SME AI Pulse (Dec 2025 to Feb 2026): around 65% of non-adopting SMEs cite distrust of AI decision-making or preference for human control; construction under 30% adoption; let AI draft, keep decisions with a person; pick one weekly drafting job for January",
    "batch": "batches/2026-12-24.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-26",
@@ -460,7 +460,7 @@
    "pillar": "Tech Risk",
    "topic": "Old work phone after a Christmas upgrade still holds job app (addresses, access notes), photos inside homes, wholesaler login; ACSC disposal steps (back up, move authenticator, remove from trusted devices, remove SIM/memory card, factory reset; signing out not enough); ACSC new phone setup (screen lock ~5 min, auto updates, remote erase, official app stores); same when a tech upgrades or leaves",
    "batch": "batches/2026-12-24.json",
-   "status": "rendered"
+   "status": "scheduled"
   }
  ]
 }
