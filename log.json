@@ -207,12 +207,57 @@
    "fact": "StatCounter mobile OS share Australia, September 2026: iOS 62.59%, Android 37.4% (share of mobile web page views)",
    "source": "https://gs.statcounter.com/os-market-share/mobile/australia",
    "checked": "2026-12-13"
+  },
+  {
+   "fact": "OAIC blog (8 Nov 2024), Exercise caution when responding to negative reviews: 'AQE' and Noonan Real Estate Agency Pty Ltd [2024] AICmr 237: agency's reply to a tenant's Google review disclosed his full name, occupation and financial circumstances; OAIC found interference with privacy (APP 6); no compensation, written apology within 30 days; agency admitted it could have answered without identifying him. OAIC: 'it isn't right to expose someone's personal information to pressure them into modifying or deleting an adverse online review'",
+   "source": "https://oaic.gov.au/news/blog/exercise-caution-when-responding-to-negative-reviews",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "Google review reply tips (GBP help): keep replies short and simple; professional and polite; don't share reviewer's private info or make personal attacks; for complex issues ask reviewer to contact by phone/email; acknowledge real mistakes, don't take responsibility for things outside your control; sign off with name or initials; reply promptly; replies reviewed against content policies; reviewer notified and can change review",
+   "source": "https://support.google.com/business/answer/3474122 ; https://support.google.com/business/answer/3474050",
+   "checked": "2026-12-16",
+   "expires": "2027-01-16"
+  },
+  {
+   "fact": "National AI Centre SME AI Pulse (Fifth Quadrant, monthly, 400+ SMEs per wave), AI adoption insights Dec 2025 to Feb 2026 (published 7 May 2026): 43% of SMEs reported some AI adoption over the quarter (44% Feb 2026); trust biggest reason for non-adoption, around 65% of non-adopters cited distrust in AI decision-making or preference for human control; 54% of non-adopters say AI not relevant; 19% of SMEs don't know how to use AI; construction and agriculture under 30% adopting; adopters' top uses content generation 54%, data analytics 54%",
+   "source": "https://www.ai.gov.au/news-and-insights/blog/ai-adoption-insights-december-2025-february-2026",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "ABS Business Characteristics Survey 2024-25 (released 25 Jun 2026): around 12% of Australian businesses used AI; small and micro around 11%; medium 22% (3% in 2021-22); large 35% (9% in 2021-22); construction not broken out in release",
+   "source": "https://www.abs.gov.au/media-centre/media-releases/business-adoption-artificial-intelligence-accelerates-2024-25",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "Westpac-DataX Business Panel (Westpac Wire, 13 Nov 2026): 5.7% of SMEs under $5m turnover had identifiable spending on AI tools as of Aug 2026 (7.5% above $5m); AI spend under 1% of SME operating expenses; excludes free tools and AI bundled into existing subscriptions; not comparable with survey-based measures; construction not reported",
+   "source": "https://www.westpac.com.au/news/money-matters/2026/11/which-aussie-businesses-are-leading-the-ai-race/",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "NAB SME AI adoption (report 2, 1 Jul 2026): Q1 2026 40% of SMEs use AI, 47% don't, 13% planning (Q4 2025: 42/44/14); benefit areas productivity 58%, marketing 46%, customer service 36%; workforce readiness 3.8/10. No sample size stated",
+   "source": "https://www.nab.com.au/news/technology-ai/ai-changing-how-australian-smes-get-work-done ; https://news.nab.com.au/content/dam/nab-news/documents/economics/sme_ai_adoptionrpt_2_benefits_from_ai.pdf",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "Hnry Sole Trader Pulse (IT Brief, 5 May 2026; fieldwork 8-16 Mar 2026, MoE +/-4.4%): 74% of sole traders use AI tools (58% in 2024); tradespeople and contractors 62% have used AI for work",
+   "source": "https://itbrief.com.au/story/australian-sole-traders-embrace-ai-for-daily-business",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "ACSC How to dispose of your device securely (2022): back up data; transfer authentication apps to new device; remove device from trusted-device lists; remove SIM cards and removable media; factory reset; remove identifying markings; case study: signing out and deleting files not enough, recovery tools restored deleted files",
+   "source": "https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-device/how-dispose-your-device-securely",
+   "checked": "2026-12-16"
+  },
+  {
+   "fact": "ACSC Secure your mobile phone (2023): lock with passphrase, password, PIN or biometrics, auto-lock after short inactivity such as five minutes; automatic updates for OS and apps; remote tracking to locate and remotely erase if lost or stolen; only download apps from an official app store; keep backups on at least two other devices",
+   "source": "https://www.cyber.gov.au/sites/default/files/2023-03/2023_ACSC%20-%20Secure%20Your%20Mobile%20Phone_D1.pdf",
+   "checked": "2026-12-16"
   }
  ],
  "topic_ideas_not_yet_used": [
   "Yelp data and Request a Quote inside ChatGPT (US now, watch for AU)",
   "Service-due reminders from install dates in job software",
-  "Prompt: reply to a 1-star review without making it worse",
   "Your job software already knows your busiest hours: pulling a report",
   "Wi-Fi aircon units and remote diagnostics: what homeowners will ask",
   "Google Business Profile AI-powered messaging (pilot, RCS; check AU availability before using)",
@@ -220,7 +265,9 @@
   "ChatGPT Business Hub opened to more businesses incl. service-area (SERoundtable, ~11 Dec 2026): new verification methods (DNS TXT, meta tag, file, Cloudflare); custom date insights. Follow-up to 3 Dec post, use after 28 Jan 2027",
   "ChatGPT may credit ratings to Yelp/Tripadvisor rather than Google (SEJ, Dec 2026): check your Yelp listing (OpenAI vendor cap permitting)",
   "Xero JAX: payment follow-ups that switch to SMS, bill protection flagging bank detail changes (IT Brief, 9 Jul 2026; confirm AU availability)",
-  "orkkid study: 151 top-rated Aussie tradies tested for AI visibility, 84% invisible (verify method before using)"
+  "orkkid study: 151 top-rated Aussie tradies tested for AI visibility, 84% invisible (verify method before using)",
+  "AI adoption depends who you ask: ABS 12% (2024-25) vs NAIC 43% vs NAB 40% vs Westpac 5.7% paying; what each measures (use after Feb 2027, not straight after the 25 Dec trust post)",
+  "Offboarding a tech: remove job app access, shared logins, wholesaler accounts, authenticator, vehicle tracking (pairs with 26 Dec phone wipe post; use after Feb 2027)"
  ],
  "posts": [
   {
@@ -390,6 +437,30 @@
    "topic": "Apple Maps / Apple Business (replaced Business Connect 14 Apr 2026, free): Siri and Maps show Apple place card; iOS ~63% of AU mobile web (StatCounter Sep 2026); claim and verify, match details, temporary hours for Christmas (only open times), location insights; catches: storefront knock-backs reported, Maps ads US/Canada only",
    "batch": "batches/2026-12-20.json",
    "status": "scheduled"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "bad-review-reply-prompt",
+   "pillar": "Prompt Lab",
+   "topic": "Prompt: reply to a 1-star review over the Christmas break without making it worse (paste only the public review, under 80 words, own mistakes, invite a call, never add details from records, never invent refunds or promises); BrightLocal 89% expect owner responses (US); OAIC 2024 Noonan Real Estate determination (review reply disclosed tenant's name, occupation, finances); call first, don't ask for takedown",
+   "batch": "batches/2026-12-24.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "ai-trust-gap",
+   "pillar": "The Numbers",
+   "topic": "National AI Centre SME AI Pulse (Dec 2025 to Feb 2026): around 65% of non-adopting SMEs cite distrust of AI decision-making or preference for human control; construction under 30% adoption; let AI draft, keep decisions with a person; pick one weekly drafting job for January",
+   "batch": "batches/2026-12-24.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "old-work-phone-wipe",
+   "pillar": "Tech Risk",
+   "topic": "Old work phone after a Christmas upgrade still holds job app (addresses, access notes), photos inside homes, wholesaler login; ACSC disposal steps (back up, move authenticator, remove from trusted devices, remove SIM/memory card, factory reset; signing out not enough); ACSC new phone setup (screen lock ~5 min, auto updates, remote erase, official app stores); same when a tech upgrades or leaves",
+   "batch": "batches/2026-12-24.json",
+   "status": "rendered"
   }
  ]
 }

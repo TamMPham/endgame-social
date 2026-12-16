@@ -1,0 +1,152 @@
+[
+ {
+  "date": "2026-12-24",
+  "slug": "bad-review-reply-prompt",
+  "pillar": "Prompt Lab",
+  "accent": "systems",
+  "theme": "dark",
+  "topic": "Prompt: reply to a 1-star review over the Christmas break without making it worse (paste only the public review, under 80 words, own mistakes, invite a call, never add details from records, never invent refunds or promises); BrightLocal 89% expect owner responses (US); OAIC 2024 Noonan Real Estate determination (review reply disclosed tenant's name, occupation, finances); call first, don't ask for takedown",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "1-star review over the break? **A prompt for the reply.**",
+    "sub": "How to answer an angry review calmly, without handing over anyone's private details."
+   },
+   {
+    "type": "point",
+    "title": "Who the reply is for",
+    "body": "In a US survey, 89% of people said they expect owners to respond to reviews. Your reply is mostly read by **the next homeowner deciding who to call**.",
+    "source": "BrightLocal, Local Consumer Review Survey 2026 (US)"
+   },
+   {
+    "type": "point",
+    "kicker": "2024 · OAIC",
+    "title": "Where replies go wrong",
+    "body": "A real estate agency answered a tenant's Google review with his **full name, occupation and finances**. The privacy regulator found it had interfered with his privacy.",
+    "source": "OAIC, ‘AQE’ and Noonan Real Estate Agency [2024] AICmr 237"
+   },
+   {
+    "type": "prompt",
+    "title": "The prompt",
+    "prompt": "Reply for [business], an aircon company in [city], to this review:\n[paste review]\n\nUnder 80 words. Thank them, own anything we got wrong, and ask them to call [name] on [number].\nOnly mention what the review says. Never add details from our records. Never invent facts or promise refunds. Don't argue."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Call first if you can",
+    "body": "If you know who it is, **ring them about the problem** before you reply. Then post a short, calm public reply. Don't ask them to take the review down."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Paste the review only",
+    "body": "The prompt needs the public review text and nothing else. **Leave job notes, addresses and invoices out**, so they can't end up in the reply."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Read it before it posts",
+    "body": "Cut anything defensive and **any promise you can't keep over the break**. Sign off with your first name."
+   },
+   {
+    "type": "close",
+    "title": "Write the reply for **the next person who reads it**.",
+    "body": "Save this for the first review that stings."
+   }
+  ],
+  "linkedin": "A bad review can land while the business is shut for Christmas. In a heatwave it's usually about waiting: \"rang three times, nobody came back to me.\"\n\nThe reply matters more than it feels like it should. In BrightLocal's 2026 survey of US consumers, 89% said they expect owners to respond to reviews. Most people who read your reply are homeowners deciding who to call next.\n\nIt's also where owners get into trouble. In 2024 the privacy regulator, the OAIC, found a real estate agency had interfered with a tenant's privacy after it answered his Google review with his full name, occupation and financial circumstances. The Privacy Act generally doesn't cover businesses with turnover of $3 million or less, but nobody wants to be the business that did that.\n\nHere's a prompt that keeps the reply calm and keeps your records out of it:\n\n\"Reply for [business], an aircon company in [city], to this review: [paste review]. Under 80 words. Thank them, own anything we got wrong, and ask them to call [name] on [number]. Only mention what the review says. Never add details from our records. Never invent facts or promise refunds. Don't argue.\"\n\nPaste in the public review and nothing else. If you know who it is, ring them about the problem first, and don't ask them to take the review down. Then read the draft out loud and cut anything defensive, or any promise you can't keep before you're back.\n\nSources: BrightLocal, Local Consumer Review Survey 2026 (US); OAIC, Exercise caution when responding to negative reviews (Nov 2024).",
+  "facebook": "Christmas Eve prompt, in case a 1-star review lands while you're shut. Paste the review, and nothing else, into your AI tool with the prompt on slide 4. It keeps the reply under 80 words, owns any mistake, asks them to call you and never adds details from your records. That last part matters. In 2024 the privacy regulator found a real estate agency had interfered with a tenant's privacy by naming him and his finances in a review reply.",
+  "instagram": "1-star review over the break? A prompt for the reply.\n\nMost people reading your reply are homeowners deciding who to call next. In a US survey, 89% said they expect owners to respond to reviews (BrightLocal 2026).\n\nPaste the review, and only the review, into your AI tool with the prompt on slide 4. It keeps the reply short, owns any mistake and never adds details from your records. In 2024 the OAIC, the privacy regulator, found a real estate agency had interfered with a tenant's privacy by naming him and his finances in a review reply.\n\nRead the draft before it posts, and don't promise anything you can't do before you're back.\n\n#airconditioning #hvacbusiness #aitools #tradietech #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://www.brightlocal.com/learn/local-consumer-review-survey/",
+   "https://oaic.gov.au/news/blog/exercise-caution-when-responding-to-negative-reviews",
+   "https://www.oaic.gov.au/privacy/privacy-for-organisations/small-business"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "ai-trust-gap",
+  "pillar": "The Numbers",
+  "accent": "numbers",
+  "theme": "paper",
+  "topic": "National AI Centre SME AI Pulse (Dec 2025 to Feb 2026): around 65% of non-adopting SMEs cite distrust of AI decision-making or preference for human control; construction under 30% adoption; let AI draft, keep decisions with a person; pick one weekly drafting job for January",
+  "slides": [
+   {
+    "type": "stat",
+    "big": "65%",
+    "title": "of Australian small and medium businesses not using AI say they **don't trust its decisions**, or want a person in control.",
+    "body": "In our view, that's the right instinct. Let AI draft. Keep the decisions.",
+    "source": "National AI Centre, SME AI Pulse, Dec 2025 to Feb 2026 (around 65%)"
+   }
+  ],
+  "linkedin": "Merry Christmas. If you're checking your phone somewhere between the ham and the pav, here's one number to think about over the break.\n\nThe National AI Centre tracks AI use in Australian small and medium businesses with a monthly survey. Across December to February, around 65% of the businesses not using AI said the reason was trust. They didn't trust AI to make decisions, or they preferred a person to stay in control. Construction was one of the lowest-adopting industries, with fewer than 30% of businesses using AI.\n\nIn our view, that scepticism is healthy, and it points to where AI fits in an aircon business. Let it draft. Keep the decisions.\n\nDrafting is the safe end. Turning a site voice note into a quote summary, a job history into a two-line brief before a callback, or an angry review into a calm reply. A person reads every word before it goes anywhere.\n\nDecisions are where we'd keep a human: the price, the diagnosis, which tech goes where and who gets a refund. Any tool that acts on its own should show you what it's about to do and wait for a yes.\n\nIf you get a quiet morning in the new year, pick one drafting job you do every week and try AI there first.\n\nSource: National AI Centre, AI adoption insights, December 2025 to February 2026 (SME AI Pulse, run by Fifth Quadrant).",
+  "facebook": "Merry Christmas. One number for the quiet days. Around 65% of Australian small and medium businesses that don't use AI say it's because they don't trust it to make decisions, or want a person in control (National AI Centre). We think that's the right instinct. Let AI draft the quote summary or the review reply, and keep the price, the diagnosis and any refund with a human. Pick one drafting job to try in January.",
+  "instagram": "65% of Australian small and medium businesses not using AI say they don't trust its decisions, or want a person in control.\n\nThat's around 65% of non-users in the National AI Centre's SME survey (Dec 2025 to Feb 2026). Construction was one of the lowest-adopting industries, under 30%.\n\nIn our view, that's a healthy instinct. Let AI draft the quote summary or the review reply. Keep the price, the diagnosis and any refund with a person.\n\nMerry Christmas. Pick one drafting job to try in January.\n\n#airconditioning #hvacbusiness #aitools #smallbusinessaustralia #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.ai.gov.au/news-and-insights/blog/ai-adoption-insights-december-2025-february-2026"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "old-work-phone-wipe",
+  "pillar": "Tech Risk",
+  "accent": "risk",
+  "theme": "dark",
+  "topic": "Old work phone after a Christmas upgrade still holds job app (addresses, access notes), photos inside homes, wholesaler login; ACSC disposal steps (back up, move authenticator, remove from trusted devices, remove SIM/memory card, factory reset; signing out not enough); ACSC new phone setup (screen lock ~5 min, auto updates, remote erase, official app stores); same when a tech upgrades or leaves",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Upgraded your phone for Christmas? **The old one still knows your customers.**",
+    "sub": "Before a work phone is sold, traded in or handed down, wipe it properly. The steps, from the Australian Cyber Security Centre."
+   },
+   {
+    "type": "point",
+    "title": "What's still on it",
+    "body": "The job app with addresses and **access notes**. Photos from inside customers' homes and ceiling spaces. A wholesaler trade account, still logged in."
+   },
+   {
+    "type": "point",
+    "kicker": "ACSC",
+    "title": "Signing out isn't enough",
+    "body": "Deleted files can be brought back with **recovery tools**. A factory reset is the step that wipes them.",
+    "source": "Australian Cyber Security Centre, How to dispose of your device securely"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Back up, then move your authenticator",
+    "body": "Save the photos and files you need. **Move any authenticator app to the new phone** before you wipe the old one."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Take it off your accounts",
+    "body": "Remove the old phone from the **trusted device list** on your email and other accounts. Take out the SIM and any memory card."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Factory reset it",
+    "body": "Only after a reset is it ready to **sell, trade in or hand down**."
+   },
+   {
+    "type": "point",
+    "title": "Set up the new one",
+    "body": "Screen lock after five minutes or less. **Automatic updates on.** Remote tracking on, so you can erase it if it's lost. Apps from the official store only.",
+    "source": "ACSC, Secure your mobile phone"
+   },
+   {
+    "type": "close",
+    "title": "Wipe the old phone **before it leaves your hands**.",
+    "body": "Save this for when a tech upgrades or leaves."
+   }
+  ],
+  "linkedin": "Boxing Day is when a lot of old phones change hands. There's a new one under the tree, and the old one gets handed to the kids, traded in or listed on Marketplace.\n\nIf that old phone was a work phone, think about what's still on it. The job app with customer addresses and access notes. Photos from inside people's homes and ceiling spaces. A wholesaler trade account that's still logged in, and your email.\n\nThe Australian Cyber Security Centre's guidance on getting rid of a device makes a point worth knowing. Signing out and deleting files isn't enough, because recovery tools can bring deleted files back. A factory reset is what wipes them.\n\nBefore a work phone leaves your hands, the ACSC's steps come down to this:\n1. Back up what you need, and move any authenticator app to the new phone before you wipe the old one.\n2. Remove the old phone from the trusted device lists on your accounts.\n3. Take out the SIM and any memory card.\n4. Do a factory reset.\n\nThen set up the new one properly. The ACSC recommends a screen lock that kicks in after a short time, such as five minutes, automatic updates for the system and apps, remote tracking so you can erase the phone if it's lost, and apps from the official store only.\n\nDo the same whenever a tech upgrades or leaves. Their phone holds the same customer details yours does.\n\nSources: Australian Cyber Security Centre, How to dispose of your device securely; ACSC, Secure your mobile phone.",
+  "facebook": "Boxing Day check. If you've upgraded your work phone, the old one still has your job app, customer addresses and access notes, and photos from inside people's homes. Signing out isn't enough, because deleted files can be recovered. Before it goes to the kids or the trade-in, back up, move your authenticator app, remove the phone from your accounts, take out the SIM and do a factory reset (Australian Cyber Security Centre).",
+  "instagram": "Upgraded your phone for Christmas? The old one still knows your customers.\n\nA work phone carries the job app with addresses and access notes, photos from inside people's homes and ceiling spaces, and often a wholesaler account that's still logged in.\n\nThe Australian Cyber Security Centre warns that signing out and deleting files isn't enough, because recovery tools can bring them back. Back up, move your authenticator app, remove the phone from your accounts, take out the SIM and factory reset it before it's sold or handed down.\n\nSame goes for the techs' phones.\n\n#airconditioning #hvacbusiness #cybersecurity #tradietech #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-device/how-dispose-your-device-securely",
+   "https://www.cyber.gov.au/sites/default/files/2023-03/2023_ACSC%20-%20Secure%20Your%20Mobile%20Phone_D1.pdf"
+  ]
+ }
+]
