@@ -1,0 +1,255 @@
+[
+ {
+  "date": "2026-12-27",
+  "slug": "wifi-control-at-install",
+  "pillar": "Hot Take",
+  "accent": "team",
+  "theme": "paper",
+  "topic": "Hot take: set up Wi-Fi control on the homeowner's phone before leaving every install where the system supports it (Daikin Mobile Controller for wall splits is an optional extra with a WLAN adaptor per unit; Daikin Airbase app for ducted lists push notifications and dealer contact details; Mitsubishi Electric Wi-Fi Control app in AU/NZ); homeowner's own account and email; walk through timer and modes; counterpoint: adaptor cost, time on site, home Wi-Fi issues; quote as an option, note a no on the job",
+  "slides": [
+   {
+    "type": "statement",
+    "title": "Set up the aircon app on the homeowner's phone **before you leave the install**.",
+    "body": "Use their account and their email. Walk them through the timer and the modes. Add your number where the app allows it."
+   }
+  ],
+  "linkedin": "Our Sunday hot take is that on every install where the system supports it, the tech should set up the Wi-Fi control app on the homeowner's phone before they pack up.\n\nDaikin and Mitsubishi Electric both sell Wi-Fi control here. Daikin's Mobile Controller runs its wall-mounted splits over Wi-Fi, as an optional extra with an adaptor in each indoor unit. Its Airbase app does the same for ducted systems, and the app listing includes push notifications and dealer contact details. Mitsubishi Electric has its own Wi-Fi Control app for Australia and New Zealand.\n\nThree reasons we'd make it standard. The homeowner can switch the system on from work before they get home on a 38 degree day. A timer or the wrong mode is easier to spot once you've walked them through it on their own phone. And where the app has a spot for dealer details, your business is the name they see when something goes wrong.\n\nSet it up on the homeowner's own account and email. In our view a business shouldn't hold the login to someone's home system, and the account should stay with whoever owns the house.\n\nThe strongest counterpoint is cost and time. The adaptor adds to the quote and setup adds time on site. A flaky home router can also turn into a call to you. That's fair, so quote it as an option. If they say no, note it on the job so nobody chases it later.\n\nSources: Daikin Australia, Mobile Controller FAQ; Daikin Airbase app listing; Mitsubishi Electric Wi-Fi Control installation guide.",
+  "facebook": "Sunday opinion. If the system supports Wi-Fi control, set the app up on the homeowner's phone before you leave the install. Use their own account and email, walk them through the timer and the modes, and add your number where the app allows it (Daikin's Airbase app, for one, lists dealer contact details among its features). The adaptor costs extra and setup takes time, so quote it as an option and note a no on the job.",
+  "instagram": "Set up the aircon app on the homeowner's phone before you leave the install.\n\nDaikin and Mitsubishi Electric both sell Wi-Fi control in Australia. Daikin's Airbase app for ducted systems lists push notifications and dealer contact details among its features (App Store listing).\n\nUse the homeowner's own account and email. Walk them through the timer and the modes, and put your number in the app where you can. On a 38 degree day they can switch it on before they get home.\n\nThe adaptor is an extra cost, so quote it as an option.\n\n#airconditioning #hvacbusiness #tradietech #tradiesofaustralia #smallbusinessaustralia",
+  "sources": [
+   "https://www.daikin.com.au/faq/split-system/can-mobile-controller-control-multiple-indoor-units",
+   "https://apps.apple.com/nz/app/daikin-airbase/id1441925906",
+   "https://sparkydirect.com.au/assets/brochures/MAC-588IF-E.pdf"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "canva-cora-agent",
+  "pillar": "AI Brief",
+  "accent": "ice",
+  "theme": "dark",
+  "topic": "Canva Cora AI agent launched 9 Dec 2026 (Free and Pro, worldwide): one agent across Canva replacing a dozen-plus separate AI agents; builds editable sets of designs from a brief; Brand Kit from website/PDF/design; context from connected apps (Slack, Gmail, Zoom); monthly AI allowance, free users limited; aircon uses: new-system sheet left at install, January posts from job photos; guardrails: give it real hours and service areas, never invent prices/rebates/model specs, keep customer details out, think before connecting Gmail; caveat: Canva paused AI 2.0 over cost and quality, Cora is the rebuild",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Canva's new AI agent can make **a whole set of designs from one brief**.",
+    "sub": "Cora launched on 9 December. What it could make for an aircon business this week, and what to check before anything prints."
+   },
+   {
+    "type": "point",
+    "kicker": "9 Dec 2026 · Canva",
+    "title": "What launched",
+    "body": "One AI agent that works across Canva. Give it a brief and it builds a set of designs, from social posts to documents, and **everything stays editable**. Canva says it's on Free and Pro plans worldwide.",
+    "source": "Canva Newsroom; Startup Daily, 9 Dec 2026"
+   },
+   {
+    "type": "point",
+    "title": "Where it fits an aircon business",
+    "body": "A one-page **‘your new system’ sheet** to leave at every install, covering filter cleaning and who to call. Then a month of posts built from your own job photos."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Set up your Brand Kit first",
+    "body": "Your logo and colours go in before anything else. If you don't have a Brand Kit, Canva says Cora can **build one from your website** or a design you share."
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Give it the facts",
+    "body": "Paste in your real hours and service areas. Tell it to **never invent prices, rebates or model specs**, then check every number before anything prints."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Keep customer details out",
+    "body": "Use job photos without house numbers. Cora can draw on connected apps like Gmail, so **think before you connect an inbox** full of customer emails.",
+    "source": "Canva Newsroom, Meet Cora"
+   },
+   {
+    "type": "point",
+    "title": "Two things to know",
+    "body": "Canva paused its previous AI upgrade after costs rose and quality fell short. Cora is the rebuild. It runs on a **monthly AI allowance**, and free accounts get a limited share.",
+    "source": "SmartCompany and Forbes Australia, 9 Dec 2026"
+   },
+   {
+    "type": "close",
+    "title": "Let Cora do the layout. **You supply the facts.**",
+    "body": "Save this for a quiet morning this week."
+   }
+  ],
+  "linkedin": "Canva launched an AI agent called Cora on 9 December. If your business already makes its flyers and social posts in Canva, it's worth an hour of the quiet week.\n\nCora replaces Canva's separate AI tools with one agent that works across the whole platform. You give it a brief and it builds a set of designs, from social posts to documents, and everything it makes stays editable. Canva says it's available on Free and Pro plans worldwide. It runs on a monthly AI allowance, and free accounts get a limited share.\n\nThere are two aircon jobs we'd test it on. A one-page \"your new system\" sheet to leave at every install, covering filter cleaning and who to call. And a month of January posts built from your own job photos.\n\nSet up your Brand Kit first. Canva says Cora can build one from your website or an existing design if you don't have one.\n\nThen give it the facts yourself. Paste in your real hours and service areas, and tell it to never invent prices, rebates or model specs. Old rebates are the classic trap, because a design tool may not know which programs have closed. Check every number before anything prints.\n\nKeep customer details out of it. Use job photos without house numbers, and think before connecting Gmail or anything else full of customer emails.\n\nOne honest caveat. Canva paused its previous AI upgrade after costs rose and quality fell short, and Cora is the rebuild. Test it on one design before you trust it with the lot.\n\nSources: Canva Newsroom, Meet Cora; Startup Daily and SmartCompany (9 Dec 2026); Forbes Australia (9 Dec 2026).",
+  "facebook": "Monday tech news. Canva launched an AI agent called Cora on 9 December, on Free and Pro plans (Canva). Give it a brief and it builds a set of editable designs. Two jobs worth testing this week are a one-page sheet to leave at every install, covering filter cleaning and who to call, and January's social posts from your own job photos. Give it your real hours and tell it never to invent prices or rebates. Swipe for the setup and the catch.",
+  "instagram": "Canva's new AI agent can make a whole set of designs from one brief.\n\nCora launched on 9 December for Free and Pro accounts (Canva). Give it a brief and it builds editable designs, from social posts to documents.\n\nFor an aircon business, try a one-page sheet to leave at every install, covering filter cleaning and who to call, or a month of posts from your own job photos.\n\nSet up your Brand Kit first. Then paste in your real hours and tell it never to invent prices, rebates or model specs. Check every number before it prints, and keep customer details out of it.\n\n#airconditioning #hvacbusiness #aitools #tradietech #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://canva.com/newsroom/news/cora-ai-creative-partner/",
+   "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/canva-releases-cora-one-ai-agent-to-rule-them-all-on-the-design-platform/",
+   "https://www.smartcompany.com.au/artificial-intelligence/canva-unveils-ai-design-agent-cora/",
+   "https://www.forbes.com.au/news/entrepreneurs/canva-cora-ai-agent-what-to-know/"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "service-due-reminders",
+  "pillar": "Automation Teardown",
+  "accent": "heat",
+  "theme": "dark",
+  "topic": "Service-due reminder automation from install or last service dates: weekday 7am scheduled pull of systems past their interval (Seeley International: 12-24 months homes, 6-12 heavy use/commercial), consent flag, skip booked/sold/do-not-contact, daily cap; one text naming system and suburb with opt-out, one follow-up at 14 days, YES creates booking task, log every message and STOP; send from a reply-able number (can't reply to sender ID); check built-in reminders first; guardrail: ACMA says sales content can make a mostly factual message commercial, ask at install and record the yes (can't send a message to ask for consent)",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Your install records can **book next year's services**.",
+    "sub": "A service-due reminder for aircon businesses, step by step, with the consent rule that keeps it legal."
+   },
+   {
+    "type": "point",
+    "title": "Why it's worth building",
+    "body": "Seeley International suggests a service every **12 to 24 months** for homes, and every 6 to 12 for heavy use. Your job software already knows when each system went in.",
+    "source": "Seeley International, How often should you service your air conditioner?"
+   },
+   {
+    "type": "flow",
+    "title": "The trigger",
+    "steps": [
+     {
+      "label": "Daily",
+      "text": "Each weekday at 7am, find systems past their **service interval**"
+     },
+     {
+      "label": "Consent",
+      "text": "Skip anyone without a yes to reminders recorded"
+     },
+     {
+      "label": "Skip",
+      "text": "Skip sites already booked, sold or marked do-not-contact"
+     },
+     {
+      "label": "Limit",
+      "text": "Cap daily sends at what the office can book"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "title": "The actions",
+    "steps": [
+     {
+      "label": "Send",
+      "text": "One text naming the **system and suburb**, with an opt-out"
+     },
+     {
+      "label": "Wait",
+      "text": "No reply in 14 days, one more text, then stop"
+     },
+     {
+      "label": "Book",
+      "text": "A YES creates a booking task for the office"
+     },
+     {
+      "label": "Log",
+      "text": "Record every message and every STOP"
+     }
+    ]
+   },
+   {
+    "type": "prompt",
+    "title": "The message",
+    "prompt": "Hi [first name], it's [name] from [business]. The [system] at [suburb] is due for its service.\n\nReply YES and we'll call to book a time. Reply STOP to opt out of service reminders."
+   },
+   {
+    "type": "point",
+    "title": "The tools",
+    "body": "n8n or Make, your job software's API and an SMS provider. Send from a number, because **people can't reply to a sender ID**. Check for built-in reminders first.",
+    "source": "ACMA, Telemarketing and e-marketing common issues"
+   },
+   {
+    "type": "point",
+    "title": "The guardrail",
+    "body": "Sales content can make a mostly factual message commercial. Ask at install if reminders are OK and **record the yes**, because you can't text someone to ask for consent.",
+    "source": "ACMA, Avoid sending spam"
+   },
+   {
+    "type": "close",
+    "title": "The install date is already there. **Let it book the next visit.**",
+    "body": "Save this for a quiet afternoon in January."
+   }
+  ],
+  "linkedin": "Every system you've installed will need a service, and your job software already knows when it went in. Here's a reminder workflow worth building in the quiet week.\n\nSeeley International suggests a professional service every 12 to 24 months for homes, and every 6 to 12 months for heavy use or commercial spaces. Set an interval for each system and let the software keep track.\n\nThe trigger: every weekday at 7am, a scheduled workflow finds systems whose last service or install date is past their interval. It skips anyone without a yes to service reminders recorded, any site with a service already booked, and anyone marked sold or do-not-contact. It also caps daily sends so the office isn't buried in replies.\n\nThe actions:\n- Send one text: \"Hi [first name], it's [name] from [business]. The [system] at [suburb] is due for its service. Reply YES and we'll call to book a time. Reply STOP to opt out of service reminders.\"\n- No reply in 14 days, send one more, then stop.\n- Turn a YES into a booking task for the office.\n- Log every message and every STOP.\n\nBuild it in n8n or Make with your job software's API and an SMS provider. Send from a number, because people can't reply to a sender ID. First check whether your software already has recurring reminders.\n\nThe guardrail is consent. The ACMA says a mostly factual message can still be commercial if it includes sales content, so treat this as one. Ask at install if reminders are OK and record the yes, because you can't send a text to ask.\n\nSources: Seeley International; ACMA, Avoid sending spam.",
+  "facebook": "Tuesday build for the quiet week, service-due reminders from your install dates. Each weekday morning the workflow finds systems past their service interval, texts customers who said yes to reminders, and turns every YES into a booking task for the office. It skips anyone already booked and stops after one follow-up. Ask for that yes at install, because the ACMA says sales content can make a message commercial, and you can't text someone to ask for consent. Swipe for the build.",
+  "instagram": "Your install records can book next year's services.\n\nEach weekday morning, a workflow finds systems in your job software that are past their service interval. Seeley International suggests every 12 to 24 months for homes. Customers who said yes to reminders get one short text naming their system and suburb, and a YES becomes a booking task for the office. No reply in 14 days, one more text, then it stops.\n\nOne guardrail. Ask at install if reminders are OK and record the yes. The ACMA says a mostly factual message can still be commercial if it includes sales content, and you can't text people to ask for consent.\n\n#airconditioning #hvacbusiness #automation #businessautomation #tradietech #tradiesofaustralia",
+  "sources": [
+   "https://www.seeleyinternational.com/blog/how-often-should-you-service-your-air-conditioner/",
+   "https://acma.gov.au/telemarketing-and-e-marketing-common-issues-and-mistakes",
+   "https://www.acma.gov.au/avoid-sending-spam"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "bing-places-listing",
+  "pillar": "Getting Found",
+  "accent": "psych",
+  "theme": "dark",
+  "topic": "Bing Places for Business: Bing 19.8% of desktop search in AU, 9.4% all devices (StatCounter Nov 2026); property managers/strata/offices searching on work PCs; listing feeds Bing search and Bing Maps, Copilot seen showing local results with a map (Feb 2025); free at bing.com/forbusiness; import Google Business Profile auto-verifies if GBP verified and syncs edits; service-area businesses can hide address; 7-14 day publishing cycle; do it after Google profile and reviews",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Your Google listing is sorted. **Now claim the Bing one.**",
+    "sub": "It's free and it imports from your Google profile. How to set it up, and why property managers matter."
+   },
+   {
+    "type": "stat",
+    "big": "20%",
+    "title": "of desktop searches in Australia go through **Bing**.",
+    "body": "Across phones and computers it's about 9%. The desktop figure is the one to watch if offices book your work.",
+    "source": "StatCounter, November 2026 (19.8% desktop, 9.4% all devices)"
+   },
+   {
+    "type": "point",
+    "title": "Where it shows up",
+    "body": "Your Bing Places listing feeds **Bing search and Bing Maps**. Microsoft's Copilot has also been seen showing local businesses on a map in its answers.",
+    "source": "Bing Webmaster Blog, Oct 2025; Search Engine Roundtable, Feb 2025"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Import from Google",
+    "body": "At bing.com/forbusiness, import your Google Business Profile. If it's verified there, **your Bing listing is verified too**.",
+    "source": "Whitespark, Bing Places guide"
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Match the details",
+    "body": "Check the hours, phone, website and service areas came across. For imported listings, edits on Google **flow through to Bing**."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Hide your home address",
+    "body": "Bing makes it optional for service-area businesses. If customers can't visit you, **choose not to show it**."
+   },
+   {
+    "type": "point",
+    "title": "Two catches",
+    "body": "New listings take **one to two weeks** to publish. And on phones Bing is a small slice, so do this after your Google profile and reviews are sorted.",
+    "source": "BrightLocal, Bing Places guide; StatCounter"
+   },
+   {
+    "type": "close",
+    "title": "One import, **one more map you're on**.",
+    "body": "Save this for your first morning back."
+   }
+  ],
+  "linkedin": "If you've done the work on your Google profile, there's one more free listing worth claiming before the new year. Bing.\n\nStatCounter puts Bing at about 9% of search in Australia across all devices in November, and close to 20% of desktop searches. That desktop number matters if property managers or strata book some of your work, because some of those searches will happen on a work PC.\n\nYour Bing Places listing feeds Bing search results and Bing Maps. Microsoft's Copilot has also been seen showing local businesses on a map in its answers.\n\nSetting it up is free, and the quickest way in is to import your Google Business Profile. Whitespark's guide says the import verifies your Bing listing automatically if your Google profile is already verified, and edits you make on Google flow through to Bing.\n\nThree checks once it's in:\n1. Hours, phone, website and service areas match your Google profile.\n2. If you work from home, choose not to show your address. Bing makes it optional.\n3. Search Bing for aircon repair in your suburb in a week or two. BrightLocal says new listings go through a 7 to 14 day publishing cycle.\n\nOne honest caveat. On phones, Bing is a small slice, so this comes after your Google profile and reviews are in order. It's a quick job with a small but real payoff.\n\nSources: StatCounter, search engine market share Australia (Nov 2026); Bing Webmaster Blog (Oct 2025); Whitespark and BrightLocal, Bing Places guides; Search Engine Roundtable (Feb 2025).",
+  "facebook": "Wednesday listing check. If your Google profile is sorted, claim your free Bing Places listing too. Bing handles close to 20% of desktop searches in Australia (StatCounter), which matters if property managers or offices book your work. Import your Google Business Profile and, if that profile is verified, the Bing one is verified too (Whitespark). Hide your address if you work from home, and give it a week or two to appear.",
+  "instagram": "Your Google listing is sorted. Now claim the Bing one.\n\nBing handles close to 20% of desktop searches in Australia (StatCounter, Nov 2026). If property managers or offices book your work, some of them are searching on a work PC.\n\nBing Places for Business is free. Import your Google Business Profile and, if it's verified, the Bing listing is verified too (Whitespark). Match your hours and service areas, hide your address if you work from home, and give it a week or two to appear.\n\nSwipe for the steps.\n\n#airconditioning #hvacbusiness #localseo #smallbusinessaustralia #tradiesofaustralia #tradietech",
+  "sources": [
+   "https://gs.statcounter.com/search-engine-market-share/desktop/australia",
+   "https://gs.statcounter.com/search-engine-market-share/all/australia",
+   "https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research",
+   "https://whitespark.ca/guides/the-ultimate-guide-to-your-bing-places-listing/",
+   "https://www.brightlocal.com/learn/how-to-add-or-claim-a-bing-places-for-business-listing/",
+   "https://www.seroundtable.com/bing-copilot-answers-map-local-results-38964.html"
+  ]
+ }
+]

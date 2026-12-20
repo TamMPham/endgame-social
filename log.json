@@ -253,13 +253,74 @@
    "fact": "ACSC Secure your mobile phone (2023): lock with passphrase, password, PIN or biometrics, auto-lock after short inactivity such as five minutes; automatic updates for OS and apps; remote tracking to locate and remotely erase if lost or stolen; only download apps from an official app store; keep backups on at least two other devices",
    "source": "https://www.cyber.gov.au/sites/default/files/2023-03/2023_ACSC%20-%20Secure%20Your%20Mobile%20Phone_D1.pdf",
    "checked": "2026-12-16"
+  },
+  {
+   "fact": "Canva launched Cora (9 Dec 2026), one AI agent across the Canva platform replacing more than a dozen specialised AI agents; builds editable sets of designs (presentations, documents, social posts) from a brief; can create a Brand Kit from a website, PDF or existing design; draws context from connected apps (Slack, Gmail, Zoom); everything editable; Canva newsroom says available on Free and Pro worldwide (Business wording conflicts); three modes Standard/Premium/Ultra; free users get a portion of AI credits (usage-based); Canva kept its generative AI off switch (introduced Nov 2026); previous Canva AI 2.0 paused after costs rose and quality fell short",
+   "source": "https://canva.com/newsroom/news/cora-ai-creative-partner/ ; https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/canva-releases-cora-one-ai-agent-to-rule-them-all-on-the-design-platform/ ; https://www.smartcompany.com.au/artificial-intelligence/canva-unveils-ai-design-agent-cora/ ; https://www.forbes.com.au/news/entrepreneurs/canva-cora-ai-agent-what-to-know/",
+   "checked": "2026-12-20",
+   "expires": "2027-01-20"
+  },
+  {
+   "fact": "Creative AI News (8 Dec 2026, citing Canva help/pricing pages): Cora on Canva Free up to 20 uses a month across Standard and Premium; Pro Standard fair use, Premium up to 200, Ultra up to 20 a month; top-ups valid 90 days (US prices; treat as indicative)",
+   "source": "https://www.creativeainews.com/articles/canva-cora-ai-assistant-free-pro-limits-2026/",
+   "checked": "2026-12-20",
+   "expires": "2027-01-20"
+  },
+  {
+   "fact": "Daikin Australia Mobile Controller app operates wall-mounted units via Wi-Fi or internet, up to ten indoor units, each needs a WLAN adaptor; optional extra. Daikin Airbase app (Daikin Australia, v1.1.0 Oct 2025) for ducted and Sky Air light commercial with BRP15B61 adaptor: on/off, temp, fan, mode, timers, push notifications, setup wizard, dealer contact details, maintenance functions; zone control needs Daikin zone controller",
+   "source": "https://www.daikin.com.au/faq/split-system/can-mobile-controller-control-multiple-indoor-units ; https://apps.apple.com/nz/app/daikin-airbase/id1441925906",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Mitsubishi Electric Wi-Fi interface MAC-588IF-E installation guide (AU/NZ, mitsubishielectric.com.au/wifi): control your heat pump via Wi-Fi through the Wi-Fi Control app",
+   "source": "https://sparkydirect.com.au/assets/brochures/MAC-588IF-E.pdf",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Daikin Australia: clean indoor unit filters every two weeks as a general rule, more often in dusty or polluted environments",
+   "source": "https://www.daikin.com.au/faq/maintenance/how-often-clean-air-conditioner-filter",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Seeley International: residential professional aircon service every 12-24 months; heavy use or commercial every 6-12 months; ducted evaporative and split at least once a year; manufacturers often require regular maintenance for warranty",
+   "source": "https://www.seeleyinternational.com/blog/how-often-should-you-service-your-air-conditioner/",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "StatCounter search engine market share Australia, November 2026: all platforms Google 87.59%, Bing 9.42%, Yahoo 1.62%, DuckDuckGo 0.92%; desktop Google 75.8%, Bing 19.82%",
+   "source": "https://gs.statcounter.com/search-engine-market-share/all/australia ; https://gs.statcounter.com/search-engine-market-share/desktop/australia",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Bing Places for Business: free; moved to bing.com/forbusiness (Oct 2025) with improved Google import; listings appear in Bing search and Bing Maps; mobile-responsive from May 2026. Import from Google Business Profile auto-verifies if GBP verified, and GBP edits sync to Bing (Whitespark); service-area businesses can optionally hide address; new single listings go through 7-14 day publishing cycle (BrightLocal). Bing Copilot answers seen showing map and local results incl. ads (SERoundtable, 28 Feb 2025)",
+   "source": "https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research ; https://whitespark.ca/guides/the-ultimate-guide-to-your-bing-places-listing/ ; https://www.brightlocal.com/learn/how-to-add-or-claim-a-bing-places-for-business-listing/ ; https://www.seroundtable.com/bing-places-for-business-mobile-friendly-41283.html ; https://www.seroundtable.com/bing-copilot-answers-map-local-results-38964.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Xero automatic bank reconciliation by JAX: global beta from Nov/Dec 2025; AU on Grow plan and above (Ignite via paid 'AI Automate' add-on); reconciles only when highly confident, otherwise suggests; opt-in per bank account; Reconciled page to review, edit, 'Remove and redo'; goal >80% of lines (target, not result). Accountants Daily (8 Dec 2026): 'A 96% accuracy rate still means some matches will be wrong'",
+   "source": "https://www.xero.com/au/features-and-tools/accounting-software/bank-reconciliation/ ; https://blog.xero.com/product-updates/automatic-bank-reconciliation-jax-beta/ ; https://www.accountantsdaily.com.au/technology/23192-xero-in-2026-and-whats-coming-in-2027-ai-apis-and-community",
+   "checked": "2026-12-20",
+   "expires": "2027-01-20"
+  },
+  {
+   "fact": "MYOB (2 Mar 2026): AI BAS tool (imports and categorises bank feed transactions, calculates GST, flags missing receipts, prepares for lodgment; first version does not lodge, human advisor oversight), bank reconciliation, AI insights, invoice chasing; free and in beta, Solo, Business Lite and Pro first",
+   "source": "https://www.smartcompany.com.au/artificial-intelligence/myob-ai-bas-new-tools-small-buisness/",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Fergus (13 Sep 2026): Fergus Assistant (web) and mobile type-or-speak updates into quotes/invoices available AU, NZ, UK; Fergus AI handling admin from enquiry to invoice rolling out the following week; 26,000+ tradespeople (company-sourced)",
+   "source": "https://completeaitraining.com/news/fergus-launches-ai-first-job-management-for-tradespeople/",
+   "checked": "2026-12-20"
+  },
+  {
+   "fact": "Telstra Scam Protect (13 Mar 2025): on-screen warnings 'Warning: Potential Fraud', 'Unverified: Overseas Call', 'Warning: Suspicious Calling Pattern' (high volume from a single number); all retail and wholesale services incl. Boost and Belong; no info on how businesses fix false flags",
+   "source": "https://www.telstra.com.au/exchange/suspicious-phone-calls--what-telstra-is-doing-to-raise-the-alarm",
+   "checked": "2026-12-20"
   }
  ],
  "topic_ideas_not_yet_used": [
   "Yelp data and Request a Quote inside ChatGPT (US now, watch for AU)",
-  "Service-due reminders from install dates in job software",
   "Your job software already knows your busiest hours: pulling a report",
-  "Wi-Fi aircon units and remote diagnostics: what homeowners will ask",
   "Google Business Profile AI-powered messaging (pilot, RCS; check AU availability before using)",
   "Meta AI business agent in WhatsApp Business: what it can answer for a trade business (check AU availability and date)",
   "ChatGPT Business Hub opened to more businesses incl. service-area (SERoundtable, ~11 Dec 2026): new verification methods (DNS TXT, meta tag, file, Cloudflare); custom date insights. Follow-up to 3 Dec post, use after 28 Jan 2027",
@@ -267,7 +328,11 @@
   "Xero JAX: payment follow-ups that switch to SMS, bill protection flagging bank detail changes (IT Brief, 9 Jul 2026; confirm AU availability)",
   "orkkid study: 151 top-rated Aussie tradies tested for AI visibility, 84% invisible (verify method before using)",
   "AI adoption depends who you ask: ABS 12% (2024-25) vs NAIC 43% vs NAB 40% vs Westpac 5.7% paying; what each measures (use after Feb 2027, not straight after the 25 Dec trust post)",
-  "Offboarding a tech: remove job app access, shared logins, wholesaler accounts, authenticator, vehicle tracking (pairs with 26 Dec phone wipe post; use after Feb 2027)"
+  "Offboarding a tech: remove job app access, shared logins, wholesaler accounts, authenticator, vehicle tracking (pairs with 26 Dec phone wipe post; use after Feb 2027)",
+  "Xero JAX automatic bank reconciliation for aircon businesses (Grow plan and above in AU): what to switch on per account, what to check before BAS (not last-30-days news; use for The Numbers or Prompt Lab, or as AI Brief if Xero ships an update)",
+  "Telstra Scam Protect labels: can a tech's high-volume outbound calls be flagged 'Suspicious Calling Pattern'? (needs a source on false flags before using)",
+  "Microsoft Outlook mobile voice catch-up / voice triage (Dec 2026 release notes): check which licences get it before using",
+  "Prompt: turn a model's manual into a one-page homeowner handover sheet (Daikin: clean filters every two weeks), with never-invent guardrail; follow-up to 28 Dec Canva post, use after Feb 2027"
  ],
  "posts": [
   {
@@ -461,6 +526,38 @@
    "topic": "Old work phone after a Christmas upgrade still holds job app (addresses, access notes), photos inside homes, wholesaler login; ACSC disposal steps (back up, move authenticator, remove from trusted devices, remove SIM/memory card, factory reset; signing out not enough); ACSC new phone setup (screen lock ~5 min, auto updates, remote erase, official app stores); same when a tech upgrades or leaves",
    "batch": "batches/2026-12-24.json",
    "status": "scheduled"
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "wifi-control-at-install",
+   "pillar": "Hot Take",
+   "topic": "Hot take: set up Wi-Fi control on the homeowner's phone before leaving every install where the system supports it (Daikin Mobile Controller for wall splits is an optional extra with a WLAN adaptor per unit; Daikin Airbase app for ducted lists push notifications and dealer contact details; Mitsubishi Electric Wi-Fi Control app in AU/NZ); homeowner's own account and email; walk through timer and modes; counterpoint: adaptor cost, time on site, home Wi-Fi issues; quote as an option, note a no on the job",
+   "batch": "batches/2026-12-27.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "canva-cora-agent",
+   "pillar": "AI Brief",
+   "topic": "Canva Cora AI agent launched 9 Dec 2026 (Free and Pro, worldwide): one agent across Canva replacing a dozen-plus separate AI agents; builds editable sets of designs from a brief; Brand Kit from website/PDF/design; context from connected apps (Slack, Gmail, Zoom); monthly AI allowance, free users limited; aircon uses: new-system sheet left at install, January posts from job photos; guardrails: give it real hours and service areas, never invent prices/rebates/model specs, keep customer details out, think before connecting Gmail; caveat: Canva paused AI 2.0 over cost and quality, Cora is the rebuild",
+   "batch": "batches/2026-12-27.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-29",
+   "slug": "service-due-reminders",
+   "pillar": "Automation Teardown",
+   "topic": "Service-due reminder automation from install or last service dates: weekday 7am scheduled pull of systems past their interval (Seeley International: 12-24 months homes, 6-12 heavy use/commercial), consent flag, skip booked/sold/do-not-contact, daily cap; one text naming system and suburb with opt-out, one follow-up at 14 days, YES creates booking task, log every message and STOP; send from a reply-able number (can't reply to sender ID); check built-in reminders first; guardrail: ACMA says sales content can make a mostly factual message commercial, ask at install and record the yes (can't send a message to ask for consent)",
+   "batch": "batches/2026-12-27.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "bing-places-listing",
+   "pillar": "Getting Found",
+   "topic": "Bing Places for Business: Bing 19.8% of desktop search in AU, 9.4% all devices (StatCounter Nov 2026); property managers/strata/offices searching on work PCs; listing feeds Bing search and Bing Maps, Copilot seen showing local results with a map (Feb 2025); free at bing.com/forbusiness; import Google Business Profile auto-verifies if GBP verified and syncs edits; service-area businesses can hide address; 7-14 day publishing cycle; do it after Google profile and reviews",
+   "batch": "batches/2026-12-27.json",
+   "status": "rendered"
   }
  ]
 }
