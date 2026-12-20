@@ -533,7 +533,7 @@
    "pillar": "Hot Take",
    "topic": "Hot take: set up Wi-Fi control on the homeowner's phone before leaving every install where the system supports it (Daikin Mobile Controller for wall splits is an optional extra with a WLAN adaptor per unit; Daikin Airbase app for ducted lists push notifications and dealer contact details; Mitsubishi Electric Wi-Fi Control app in AU/NZ); homeowner's own account and email; walk through timer and modes; counterpoint: adaptor cost, time on site, home Wi-Fi issues; quote as an option, note a no on the job",
    "batch": "batches/2026-12-27.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-28",
@@ -541,7 +541,7 @@
    "pillar": "AI Brief",
    "topic": "Canva Cora AI agent launched 9 Dec 2026 (Free and Pro, worldwide): one agent across Canva replacing a dozen-plus separate AI agents; builds editable sets of designs from a brief; Brand Kit from website/PDF/design; context from connected apps (Slack, Gmail, Zoom); monthly AI allowance, free users limited; aircon uses: new-system sheet left at install, January posts from job photos; guardrails: give it real hours and service areas, never invent prices/rebates/model specs, keep customer details out, think before connecting Gmail; caveat: Canva paused AI 2.0 over cost and quality, Cora is the rebuild",
    "batch": "batches/2026-12-27.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-29",
@@ -549,7 +549,7 @@
    "pillar": "Automation Teardown",
    "topic": "Service-due reminder automation from install or last service dates: weekday 7am scheduled pull of systems past their interval (Seeley International: 12-24 months homes, 6-12 heavy use/commercial), consent flag, skip booked/sold/do-not-contact, daily cap; one text naming system and suburb with opt-out, one follow-up at 14 days, YES creates booking task, log every message and STOP; send from a reply-able number (can't reply to sender ID); check built-in reminders first; guardrail: ACMA says sales content can make a mostly factual message commercial, ask at install and record the yes (can't send a message to ask for consent)",
    "batch": "batches/2026-12-27.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2026-12-30",
@@ -557,7 +557,7 @@
    "pillar": "Getting Found",
    "topic": "Bing Places for Business: Bing 19.8% of desktop search in AU, 9.4% all devices (StatCounter Nov 2026); property managers/strata/offices searching on work PCs; listing feeds Bing search and Bing Maps, Copilot seen showing local results with a map (Feb 2025); free at bing.com/forbusiness; import Google Business Profile auto-verifies if GBP verified and syncs edits; service-area businesses can hide address; 7-14 day publishing cycle; do it after Google profile and reviews",
    "batch": "batches/2026-12-27.json",
-   "status": "rendered"
+   "status": "scheduled"
   }
  ]
 }
