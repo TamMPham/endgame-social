@@ -316,6 +316,64 @@
    "fact": "Telstra Scam Protect (13 Mar 2025): on-screen warnings 'Warning: Potential Fraud', 'Unverified: Overseas Call', 'Warning: Suspicious Calling Pattern' (high volume from a single number); all retail and wholesale services incl. Boost and Belong; no info on how businesses fix false flags",
    "source": "https://www.telstra.com.au/exchange/suspicious-phone-calls--what-telstra-is-doing-to-raise-the-alarm",
    "checked": "2026-12-20"
+  },
+  {
+   "fact": "Ideally consumer survey (809 Australians; eCommerceNews 2 Oct 2026, B&T 14 Sep 2026): half have used AI tools to research a purchase (27% regularly, 23% once or twice); only 3% would buy on an AI recommendation alone; for an unfamiliar AI-suggested brand 52% would search Google, 21% check review sites; most trusted source for a major purchase: Google search 26%, friends/family 25%, online reviews 20%, AI assistant 6%; last research tool used: Google 66%, ChatGPT 31%; 44% using AI to research more often; fieldwork dates not stated",
+   "source": "https://ecommercenews.com.au/story/half-of-australians-using-ai-to-research-purchases ; https://www.bandt.com.au/just-3-of-aussies-would-buy-a-product-on-an-ai-recommendation-alone/",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "CHOICE, What size air conditioner do I need? (published/updated 4 Nov 2026): factors are room length, width and ceiling height (volume), insulation, location, which way the room faces, windows/shading/coverings; size chart is 'a rough guide'; some installers and online calculators 'offer only a simplistic analysis and may tend to recommend a larger capacity than you really need'; manufacturer and installer calculators 'usually tend to overestimate the capacity you need'; recommends AIRAH load calculators (fairair.com.au)",
+   "source": "https://www.choice.com.au/home-and-living/heating-and-cooling/air-conditioners/articles/what-size-air-conditioner-do-i-need",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "OAIC Guidance on privacy and the use of commercially available AI products (21 Oct 2024): privacy obligations apply to personal information input into AI systems and to outputs containing it; best practice is not to enter personal information, particularly sensitive information, into publicly available generative AI tools; review terms and settings (some products let the owner collect input data); turn off features that would disclose personal information",
+   "source": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "OpenAI Help, Data analysis with ChatGPT: accepts .xls, .xlsx, .csv, PDFs and text/data files; limits vary by model, plan and workspace; review generated code, outputs and assumptions; a file may upload but not be fully analysed (ask about specific parts or split large files); exact values from image tables or scans not reliable",
+   "source": "https://help.openai.com/en/articles/8437071-data-analysis-with-ChatGPT",
+   "checked": "2026-12-23",
+   "expires": "2027-01-23"
+  },
+  {
+   "fact": "Tradify Help, How to export jobs (updated 21 Sep 2026): Jobs page > filter/select > Options > Export Jobs to File; export covers job details only (no job notes or files)",
+   "source": "https://help.tradifyhq.com/hc/en-us/articles/27327169098905",
+   "checked": "2026-12-23",
+   "expires": "2027-01-23"
+  },
+  {
+   "fact": "ServiceM8 Reports tab (Online Dashboard, Business Owner role by default): Jobs By Month, Jobs Win/Lose Rate, Revenue By Category/Month, Top Clients, Job List Export (.CSV) etc.; Custom and Export reports need the Advanced Reporting Pack add-on",
+   "source": "https://servicem8.zendesk.com/hc/en-us/articles/202213180-How-do-I-generate-Reports",
+   "checked": "2026-12-23",
+   "expires": "2027-01-23"
+  },
+  {
+   "fact": "Google Business Profile Help (Help protect your Business Profile): Google will never ask for OTP or PIN; will never try to convince you to pay to maintain your Business Profile (incl. verification or reinstatement); Google doesn't charge for this; limit access, remove former employees, don't approve unknown owner/manager requests, turn on 2-Step Verification",
+   "source": "https://support.google.com/business/answer/14509283?hl=en",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "Google Business Profile Help (Help protect against fraudulent calls and texts): automated calls come from designated numbers (sample script 'Hi! I'm calling from Google Maps to update your business hours'); never asks for payment information over the phone or guarantees a special spot; suspicious call: hang up, don't press any buttons even if told to; texts: don't click links",
+   "source": "https://support.google.com/business/answer/6212928?hl=en",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "Google Business Profile Help (Manage owners and managers): Business Profile > More > Business Profile settings > People and access shows all users and pending invites; select user > Remove person; only owners can remove owners and managers; primary owner must transfer before removing self",
+   "source": "https://support.google.com/business/answer/3403100?hl=en",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "Dynamic Business (12 Nov 2026, Tom Syddall of 5 Star Tradie, expert contributor): fake 'Google' calls say listing about to be removed or unverified, press one or pay a small fee; catch tradies on a ladder or in traffic; check listing and profile access yourself; report to Scamwatch; no statistics given",
+   "source": "https://dynamicbusiness.com/expert/that-google-call-about-your-business-listing-is-probably-a-scam-here-s-how-to-tell-and-how-to-shut-it-down",
+   "checked": "2026-12-23"
+  },
+  {
+   "fact": "University of Canberra survey (2,000 Australian adults, Aug-Sep 2026; The Conversation via National Tribune, 26 Nov 2026): 76% recently came across content they first believed was real and later learned was AI-generated (self-reported); 51% use AI chatbots or tools at least weekly, 28% daily; trust: ChatGPT 34%, Copilot 24%, Gemini 24%, Claude 17%",
+   "source": "https://www.nationaltribune.com.au/76-of-australians-are-struggling-to-tell-apart-real-and-ai-content-new-report",
+   "checked": "2026-12-23"
   }
  ],
  "topic_ideas_not_yet_used": [
@@ -332,7 +390,10 @@
   "Xero JAX automatic bank reconciliation for aircon businesses (Grow plan and above in AU): what to switch on per account, what to check before BAS (not last-30-days news; use for The Numbers or Prompt Lab, or as AI Brief if Xero ships an update)",
   "Telstra Scam Protect labels: can a tech's high-volume outbound calls be flagged 'Suspicious Calling Pattern'? (needs a source on false flags before using)",
   "Microsoft Outlook mobile voice catch-up / voice triage (Dec 2026 release notes): check which licences get it before using",
-  "Prompt: turn a model's manual into a one-page homeowner handover sheet (Daikin: clean filters every two weeks), with never-invent guardrail; follow-up to 28 Dec Canva post, use after Feb 2027"
+  "Prompt: turn a model's manual into a one-page homeowner handover sheet (Daikin: clean filters every two weeks), with never-invent guardrail; follow-up to 28 Dec Canva post, use after Feb 2027",
+  "Prompt: job history summary before a callback (paste the site's last 3 jobs, get a 5-line brief for the tech), with never-invent guardrail",
+  "University of Canberra (Nov 2026): 76% of Australians recently mistook AI content for real; use for a Tech Risk on fake job photos, fake invoices or AI-edited review screenshots (needs a trade-specific source)",
+  "ServiceM8 built-in reports (Jobs By Month, Win/Lose Rate): what to look at in February; vendor cap permitting (ServiceM8 at 2 posts in Dec 2026)"
  ],
  "posts": [
   {
@@ -558,6 +619,30 @@
    "topic": "Bing Places for Business: Bing 19.8% of desktop search in AU, 9.4% all devices (StatCounter Nov 2026); property managers/strata/offices searching on work PCs; listing feeds Bing search and Bing Maps, Copilot seen showing local results with a map (Feb 2025); free at bing.com/forbusiness; import Google Business Profile auto-verifies if GBP verified and syncs edits; service-area businesses can hide address; 7-14 day publishing cycle; do it after Google profile and reviews",
    "batch": "batches/2026-12-27.json",
    "status": "scheduled"
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "job-data-year-review-prompt",
+   "pillar": "Prompt Lab",
+   "topic": "Prompt: year-end review of last year's job export (date, job type, suburb, status, value) in an AI tool that reads spreadsheets: jobs per month and 3 busiest weeks, installs/services/repairs by month, top 5 suburbs by value, quote win rate; check built-in reports first; Tradify export path (Jobs > Options > Export Jobs to File); strip names, phones, emails, street addresses first (OAIC best practice: no personal info in publicly available gen AI tools); check two answers against the software's own report (OpenAI help: review outputs and assumptions, file may upload without being fully analysed); use it to book leave outside busy weeks and aim service reminders at quiet months",
+   "batch": "batches/2026-12-31.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "ai-checks-your-quote",
+   "pillar": "The Numbers",
+   "topic": "Ideally survey of 809 Australians (eCommerceNews 2 Oct 2026, B&T 14 Sep 2026): half have used AI tools to research a purchase (27% regularly, 23% once or twice); only 3% would buy on an AI recommendation alone; 52% would Google an AI-suggested brand; CHOICE sizing guide (4 Nov 2026) says manufacturer and installer calculators usually tend to overestimate capacity and points to AIRAH load calculators; in our view, expect homeowners to check your sizing with AI, so put the reasoning on the quote (room size and ceiling height, orientation, insulation, why that kW); small survey, all purchases, directional",
+   "batch": "batches/2026-12-31.json",
+   "status": "rendered"
+  },
+  {
+   "date": "2027-01-02",
+   "slug": "fake-google-listing-calls",
+   "pillar": "Tech Risk",
+   "topic": "Fake 'Google' calls threatening your Business Profile will be removed or isn't verified, press one or pay a fee (Dynamic Business, 12 Nov 2026); in a January heatwave owners answer every unknown number; Google: never tries to convince you to pay to maintain your profile (incl. verification or reinstatement), never asks for OTP or PIN; real automated calls from designated numbers say they're from Google and why; hang up and don't press buttons; never read out codes; check More > Business Profile settings > People and access, remove unexplained users (owners only can remove); 2-Step Verification; report to Scamwatch",
+   "batch": "batches/2026-12-31.json",
+   "status": "rendered"
   }
  ]
 }

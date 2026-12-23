@@ -1,0 +1,154 @@
+[
+ {
+  "date": "2026-12-31",
+  "slug": "job-data-year-review-prompt",
+  "pillar": "Prompt Lab",
+  "accent": "systems",
+  "theme": "dark",
+  "topic": "Prompt: year-end review of last year's job export (date, job type, suburb, status, value) in an AI tool that reads spreadsheets: jobs per month and 3 busiest weeks, installs/services/repairs by month, top 5 suburbs by value, quote win rate; check built-in reports first; Tradify export path (Jobs > Options > Export Jobs to File); strip names, phones, emails, street addresses first (OAIC best practice: no personal info in publicly available gen AI tools); check two answers against the software's own report (OpenAI help: review outputs and assumptions, file may upload without being fully analysed); use it to book leave outside busy weeks and aim service reminders at quiet months",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "Before the year ends, **ask your job data what 2026 looked like**.",
+    "sub": "A prompt that turns last year's job export into your busiest weeks, your job mix and your best suburbs."
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Export last year's jobs",
+    "body": "Check your software's built-in reports first. For the rest, **export the jobs to a spreadsheet**. In Tradify it's Jobs, then Options, then Export Jobs to File.",
+    "source": "Tradify Help, How to export jobs"
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Strip the names first",
+    "body": "Delete names, phone numbers, emails and street addresses. **Keep the suburb.** The privacy regulator recommends keeping personal information out of public AI tools.",
+    "source": "OAIC, Guidance on privacy and the use of commercially available AI products"
+   },
+   {
+    "type": "prompt",
+    "title": "The prompt",
+    "prompt": "Attached: last year's jobs for my aircon business. Columns: [date, job type, suburb, status, value].\n\n1. Jobs per month, 3 busiest weeks\n2. Monthly installs, services, repairs\n3. Top 5 suburbs by total value\n4. Quote win rate, if status shows it\n\nUse only this file. Show how many rows each answer uses. If a column is missing, say so. Never invent numbers."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Check two answers",
+    "body": "Compare two numbers with **your software's own report** before you trust the rest. A file can upload without every row being analysed.",
+    "source": "OpenAI Help, Data analysis with ChatGPT"
+   },
+   {
+    "type": "point",
+    "title": "Then use it",
+    "body": "Book leave and training **outside the busiest weeks**. Aim your service reminders at the quiet months, when the techs have room."
+   },
+   {
+    "type": "close",
+    "title": "The year is already in your software. **Read it before the next one starts.**",
+    "body": "Save this for the first quiet afternoon in January."
+   }
+  ],
+  "linkedin": "It's the last day of 2026, and your job software already knows what the year looked like. Your busiest weeks, your job mix, the suburbs that paid best. Here's a prompt to get it out.\n\nCheck your software's built-in reports first. For the rest, export last year's jobs to a spreadsheet. In Tradify, for example, it's Jobs, then Options, then Export Jobs to File.\n\nStrip the personal details before the file goes anywhere. Delete names, phone numbers, emails and street addresses, and keep the suburb. The privacy regulator, the OAIC, recommends as best practice that businesses don't enter personal information into publicly available AI tools.\n\nThen upload it to an AI tool that reads spreadsheets, with this prompt:\n\n\"Attached: last year's jobs for my aircon business. Columns: date, job type, suburb, status, value. 1. Jobs per month, 3 busiest weeks. 2. Monthly installs, services, repairs. 3. Top 5 suburbs by total value. 4. Quote win rate, if status shows it. Use only this file. Show how many rows each answer uses. If a column is missing, say so. Never invent numbers.\"\n\nCheck two of the answers against your software's own report before you trust the rest. OpenAI's help page says to review the outputs and assumptions, and warns a file can upload without being fully analysed.\n\nThen put it to work. Book leave and training outside the busiest weeks, and aim your service reminders at the quiet months.\n\nSources: OAIC, Guidance on privacy and the use of commercially available AI products; OpenAI Help, Data analysis with ChatGPT; Tradify Help, How to export jobs.",
+  "facebook": "New Year's Eve job for whenever the quiet hour comes. Export last year's jobs from your job software, delete the names, phone numbers, emails and street addresses, and upload the file to an AI tool with the prompt on slide 4. It pulls out your busiest weeks, your job mix by month and your best suburbs, and tells the AI never to invent numbers. Check two answers against your software's own report before you trust the rest (OpenAI's help page warns a file can upload without being fully analysed).",
+  "instagram": "Before the year ends, ask your job data what 2026 looked like.\n\nExport last year's jobs to a spreadsheet. Delete names, phone numbers, emails and street addresses, and keep the suburb. The privacy regulator recommends keeping personal information out of public AI tools (OAIC).\n\nUpload the file to an AI tool that reads spreadsheets, with the prompt on slide 4. It asks for your busiest weeks, your job mix by month, your best suburbs and your quote win rate, and tells the AI never to invent numbers.\n\nCheck two answers against your software's own report before you trust the rest. Then book leave outside the busy weeks.\n\n#airconditioning #hvacbusiness #aitools #tradietech #smallbusinessaustralia #tradiesofaustralia",
+  "sources": [
+   "https://help.tradifyhq.com/hc/en-us/articles/27327169098905",
+   "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products",
+   "https://help.openai.com/en/articles/8437071-data-analysis-with-ChatGPT"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "ai-checks-your-quote",
+  "pillar": "The Numbers",
+  "accent": "numbers",
+  "theme": "paper",
+  "topic": "Ideally survey of 809 Australians (eCommerceNews 2 Oct 2026, B&T 14 Sep 2026): half have used AI tools to research a purchase (27% regularly, 23% once or twice); only 3% would buy on an AI recommendation alone; 52% would Google an AI-suggested brand; CHOICE sizing guide (4 Nov 2026) says manufacturer and installer calculators usually tend to overestimate capacity and points to AIRAH load calculators; in our view, expect homeowners to check your sizing with AI, so put the reasoning on the quote (room size and ceiling height, orientation, insulation, why that kW); small survey, all purchases, directional",
+  "slides": [
+   {
+    "type": "stat",
+    "big": "50%",
+    "title": "of Australians have used AI tools to **research a purchase**.",
+    "body": "Some will check your quote with it. Put the sizing reasoning on the quote, so the kW makes sense to them.",
+    "source": "Ideally survey of 809 Australians, reported Oct 2026 (27% regularly)"
+   }
+  ],
+  "linkedin": "Happy new year. Here's one number to start 2027 with.\n\nHalf of Australians have used AI tools to research a purchase, according to a survey of 809 Australians by consumer insights platform Ideally, reported in October. 27% said they do it regularly. Only 3% would buy on an AI recommendation alone, and 52% would search Google for a brand an AI assistant suggested.\n\nSo when a homeowner is choosing a new system in January, there's a fair chance they ask an AI tool what size they need, then hold your quote up against the answer.\n\nSome will have read CHOICE as well. Its sizing guide, updated in November, says manufacturer and installer calculators usually tend to overestimate the capacity you need, and points people to the AIRAH load calculators instead.\n\nIn our view the answer is to put the reasoning on the quote. Write down the room size and ceiling height, which way the room faces, the insulation, and why that kW suits it. A quote that explains itself holds up when someone checks it, whether that's a neighbour, CHOICE or a chatbot. A quote that just says \"7.1 kW split, supply and install\" leaves the homeowner to fill the gap with a generic answer.\n\nOne honest caveat. It's a small survey, and it covers every kind of purchase, so treat it as directional for aircon.\n\nSources: Ideally survey, reported by eCommerceNews (2 Oct 2026) and B&T (14 Sep 2026); CHOICE, What size air conditioner do I need? (Nov 2026).",
+  "facebook": "Happy new year. One number to start with. Half of Australians have used AI tools to research a purchase (Ideally survey of 809 Australians). So a homeowner choosing a new system this month might ask an AI tool what size they need, then compare it with your quote. Put the reasoning on the quote, like the room size, which way it faces, the insulation and why that kW suits it. A quote that explains itself holds up when someone checks it.",
+  "instagram": "Half of Australians have used AI tools to research a purchase.\n\nThat's from a survey of 809 Australians by Ideally, reported in October. Only 3% would buy on an AI recommendation alone, so most are checking.\n\nA homeowner choosing a new system this month might ask an AI tool what size they need and hold your quote up against the answer. CHOICE also tells buyers that installer calculators usually tend to overestimate capacity.\n\nPut the reasoning on the quote. The room size, which way it faces, the insulation and why that kW suits it.\n\nHappy new year.\n\n#airconditioning #hvacbusiness #aitools #chatgpt #tradiesofaustralia #smallbusinessaustralia",
+  "sources": [
+   "https://ecommercenews.com.au/story/half-of-australians-using-ai-to-research-purchases",
+   "https://www.bandt.com.au/just-3-of-aussies-would-buy-a-product-on-an-ai-recommendation-alone/",
+   "https://www.choice.com.au/home-and-living/heating-and-cooling/air-conditioners/articles/what-size-air-conditioner-do-i-need"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "fake-google-listing-calls",
+  "pillar": "Tech Risk",
+  "accent": "risk",
+  "theme": "dark",
+  "topic": "Fake 'Google' calls threatening your Business Profile will be removed or isn't verified, press one or pay a fee (Dynamic Business, 12 Nov 2026); in a January heatwave owners answer every unknown number; Google: never tries to convince you to pay to maintain your profile (incl. verification or reinstatement), never asks for OTP or PIN; real automated calls from designated numbers say they're from Google and why; hang up and don't press buttons; never read out codes; check More > Business Profile settings > People and access, remove unexplained users (owners only can remove); 2-Step Verification; report to Scamwatch",
+  "slides": [
+   {
+    "type": "cover",
+    "title": "That call from **‘Google’ about your listing** is probably a scam.",
+    "sub": "In a January heatwave you answer every unknown number. How to spot the fake listing call, and lock your profile down."
+   },
+   {
+    "type": "point",
+    "title": "What the call says",
+    "body": "A recorded voice or a rushed caller says your listing is **about to be removed**, or isn't verified. Press one, or pay a small fee today.",
+    "source": "Dynamic Business, 12 Nov 2026"
+   },
+   {
+    "type": "point",
+    "kicker": "Google Business Profile Help",
+    "title": "What Google says it never does",
+    "body": "Google says it will never try to convince you to **pay to maintain your Business Profile**, and will never ask for a one-time password or PIN.",
+    "source": "Google, Help protect your Business Profile"
+   },
+   {
+    "type": "point",
+    "num": "01",
+    "title": "Hang up. Don't press anything.",
+    "body": "Google's advice for a suspicious call is to hang up and **not press any buttons**, even if the voice tells you to.",
+    "source": "Google, Help protect against fraudulent calls and texts"
+   },
+   {
+    "type": "point",
+    "num": "02",
+    "title": "Never read out a code",
+    "body": "No verification code, PIN or password goes to **anyone who called you**, however urgent it sounds."
+   },
+   {
+    "type": "point",
+    "num": "03",
+    "title": "Check who has access",
+    "body": "In your Business Profile, go to More, Business Profile settings, then **People and access**. Remove anyone you can't account for.",
+    "source": "Google, Manage your Business Profile owners and managers"
+   },
+   {
+    "type": "point",
+    "title": "Then lock it",
+    "body": "Turn on **2-Step Verification** for the Google account that owns the profile. Report scam calls to Scamwatch.",
+    "source": "Google, Help protect your Business Profile"
+   },
+   {
+    "type": "close",
+    "title": "Google doesn't charge to keep your listing. **Hang up on anyone who asks you to pay.**",
+    "body": "Save this and share it with whoever answers your phones."
+   }
+  ],
+  "linkedin": "In a January heatwave you answer every number you don't recognise, because it might be a breakdown. Scammers pretending to be Google count on that.\n\nThe call usually goes like this. A recorded voice, or a rushed person, says your Google listing is about to be removed or isn't verified, and asks you to press one or pay a small fee today. Dynamic Business wrote it up in November. It works because the listing is where so many of a small business's calls come from.\n\nGoogle's help pages are clear. Google says it will never try to convince you to pay to maintain your Business Profile, including to have it verified or reinstated, and will never ask for a one-time password or PIN. Google does make some automated calls from designated numbers, for example to update your hours, and its sample script opens by saying it's calling from Google Maps and why.\n\nIf you get one of these calls:\n1. Hang up and don't press any buttons, even if the voice tells you to.\n2. Don't read out a code, PIN or password to anyone who called you.\n3. Check your profile yourself. Go to More, Business Profile settings, then People and access, and remove anyone you can't account for, like a former office manager or an old web designer.\n4. Turn on 2-Step Verification for the Google account that owns the profile.\n\nReport the call to Scamwatch, and give whoever answers your phones the same rules before the next hot week.\n\nSources: Google Business Profile Help (Help protect your Business Profile; Help protect against fraudulent calls and texts; Manage owners and managers); Dynamic Business (12 Nov 2026).",
+  "facebook": "Saturday scam check. If someone rings saying your Google listing is about to be removed unless you press one or pay a fee, hang up and don't press anything. Google says it will never try to convince you to pay to maintain your Business Profile, and never asks for a one-time password or PIN (Google Business Profile Help). Then check who has access under Business Profile settings, People and access, and remove anyone you can't account for. Tell whoever answers your phones this month.",
+  "instagram": "That call from \"Google\" about your listing is probably a scam.\n\nA recorded voice says your listing is about to be removed or isn't verified, then asks you to press one or pay a small fee. In a heatwave, when every unknown number might be a breakdown, it's easy to fall for.\n\nGoogle says it will never try to convince you to pay to maintain your Business Profile, and never asks for a one-time password or PIN (Google Business Profile Help).\n\nHang up without pressing anything. Then check People and access in your profile settings, remove anyone you can't account for, and turn on 2-Step Verification.\n\n#airconditioning #hvacbusiness #cybersecurity #localseo #tradiesofaustralia #smallbusinessaustralia",
+  "sources": [
+   "https://dynamicbusiness.com/expert/that-google-call-about-your-business-listing-is-probably-a-scam-here-s-how-to-tell-and-how-to-shut-it-down",
+   "https://support.google.com/business/answer/14509283?hl=en",
+   "https://support.google.com/business/answer/6212928?hl=en",
+   "https://support.google.com/business/answer/3403100?hl=en"
+  ]
+ }
+]
