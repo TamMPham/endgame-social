@@ -626,7 +626,7 @@
    "pillar": "Prompt Lab",
    "topic": "Prompt: year-end review of last year's job export (date, job type, suburb, status, value) in an AI tool that reads spreadsheets: jobs per month and 3 busiest weeks, installs/services/repairs by month, top 5 suburbs by value, quote win rate; check built-in reports first; Tradify export path (Jobs > Options > Export Jobs to File); strip names, phones, emails, street addresses first (OAIC best practice: no personal info in publicly available gen AI tools); check two answers against the software's own report (OpenAI help: review outputs and assumptions, file may upload without being fully analysed); use it to book leave outside busy weeks and aim service reminders at quiet months",
    "batch": "batches/2026-12-31.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2027-01-01",
@@ -634,7 +634,7 @@
    "pillar": "The Numbers",
    "topic": "Ideally survey of 809 Australians (eCommerceNews 2 Oct 2026, B&T 14 Sep 2026): half have used AI tools to research a purchase (27% regularly, 23% once or twice); only 3% would buy on an AI recommendation alone; 52% would Google an AI-suggested brand; CHOICE sizing guide (4 Nov 2026) says manufacturer and installer calculators usually tend to overestimate capacity and points to AIRAH load calculators; in our view, expect homeowners to check your sizing with AI, so put the reasoning on the quote (room size and ceiling height, orientation, insulation, why that kW); small survey, all purchases, directional",
    "batch": "batches/2026-12-31.json",
-   "status": "rendered"
+   "status": "scheduled"
   },
   {
    "date": "2027-01-02",
@@ -642,7 +642,7 @@
    "pillar": "Tech Risk",
    "topic": "Fake 'Google' calls threatening your Business Profile will be removed or isn't verified, press one or pay a fee (Dynamic Business, 12 Nov 2026); in a January heatwave owners answer every unknown number; Google: never tries to convince you to pay to maintain your profile (incl. verification or reinstatement), never asks for OTP or PIN; real automated calls from designated numbers say they're from Google and why; hang up and don't press buttons; never read out codes; check More > Business Profile settings > People and access, remove unexplained users (owners only can remove); 2-Step Verification; report to Scamwatch",
    "batch": "batches/2026-12-31.json",
-   "status": "rendered"
+   "status": "scheduled"
   }
  ]
 }
